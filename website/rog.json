@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T02:33:57.934836+00:00",
-  "count": 699,
+  "updated": "2026-11-30T09:18:19.323881+00:00",
+  "count": 698,
   "items": [
     {
       "id": 2676,
@@ -6039,16 +6039,6 @@
       "cost": 2700,
       "type": 3,
       "image": "https://dlcdnwebimgs.asus.com/gain/f201376f-70d8-4558-aa13-3ab6ec16bfcb/",
-      "region": "ua-ua",
-      "reward_url": null
-    },
-    {
-      "id": 6013,
-      "title": "Escape from Playtime",
-      "status": 1,
-      "cost": 2100,
-      "type": 2,
-      "image": "https://dlcdnwebimgs.asus.com/gain/c0176608-0ece-47cd-a3db-747c5b5ee008/",
       "region": "ua-ua",
       "reward_url": null
     },
