@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T15:31:13.245948+00:00",
-  "count": 696,
+  "updated": "2026-11-30T17:24:41.222494+00:00",
+  "count": 695,
   "items": [
     {
       "id": 2676,
@@ -3669,16 +3669,6 @@
       "cost": 2500,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/4e56fa76-443e-4232-9ac1-c71b2899839f/",
-      "region": "pl",
-      "reward_url": null
-    },
-    {
-      "id": 5818,
-      "title": "Twierdza Krzyżowiec Edycja Ostateczna ",
-      "status": 9,
-      "cost": 800,
-      "type": 2,
-      "image": "https://dlcdnwebimgs.asus.com/gain/8e2faefe-0b41-46e2-a0c3-b0acf3d9dc83/",
       "region": "pl",
       "reward_url": null
     },
