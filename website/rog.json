@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T13:21:33.497793+00:00",
-  "count": 698,
+  "updated": "2026-12-02T13:36:06.764750+00:00",
+  "count": 699,
   "items": [
     {
       "id": 2676,
@@ -5979,6 +5979,16 @@
       "cost": 1000,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/b47934be-8e3c-45d9-b12a-d07e6cec8ac4/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 8151,
+      "title": "Indiana Jones and the Great Circle",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/9cd7a7f2-78a5-4369-9738-81c0a75eed63/",
       "region": "tr",
       "reward_url": null
     },
