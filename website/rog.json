@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T13:36:06.764750+00:00",
-  "count": 699,
+  "updated": "2026-12-02T13:38:11.740442+00:00",
+  "count": 700,
   "items": [
     {
       "id": 2676,
@@ -5989,6 +5989,16 @@
       "cost": 2100,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/9cd7a7f2-78a5-4369-9738-81c0a75eed63/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 8152,
+      "title": "Art of Rally",
+      "status": 1,
+      "cost": 750,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/0fcae3a2-e541-4ffc-b279-2fc37c3c828c/",
       "region": "tr",
       "reward_url": null
     },
