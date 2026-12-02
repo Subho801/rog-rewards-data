@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T11:13:10.018794+00:00",
-  "count": 696,
+  "updated": "2026-12-02T11:51:28.186911+00:00",
+  "count": 697,
   "items": [
     {
       "id": 2676,
@@ -6119,6 +6119,16 @@
       "cost": 750,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/f1e8f804-22a9-4133-9190-e05fb7c9b6c7/",
+      "region": "uk",
+      "reward_url": null
+    },
+    {
+      "id": 8084,
+      "title": "Copycat",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/b1cbc3f0-8898-419f-8fd3-9f9efcd8ac1e/",
       "region": "uk",
       "reward_url": null
     },
