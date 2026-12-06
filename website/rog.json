@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T05:01:05.804273+00:00",
-  "count": 701,
+  "updated": "2026-12-06T05:01:32.401064+00:00",
+  "count": 703,
   "items": [
     {
       "id": 2676,
@@ -3859,6 +3859,26 @@
       "cost": 3500,
       "type": 3,
       "image": "https://dlcdnwebimgs.asus.com/gain/c6f4cf47-caaf-448e-8eb2-4dfca165269d/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 8126,
+      "title": "Zimowe Dropy: gry na STEAM. Co kilka dni kolejny zrzut!",
+      "status": 1,
+      "cost": 300,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/867c613f-dce3-43c2-8e22-85355e52135b/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 8127,
+      "title": "World of Tanks: Kod bonusowy na Operacje Świąteczne",
+      "status": 1,
+      "cost": 300,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c3aac4fe-7f6d-4f41-9fb1-680b9211d296/",
       "region": "pl",
       "reward_url": null
     },
