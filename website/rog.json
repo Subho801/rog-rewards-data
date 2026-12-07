@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T05:01:32.401064+00:00",
-  "count": 703,
+  "updated": "2026-12-07T02:01:14.291655+00:00",
+  "count": 696,
   "items": [
     {
       "id": 2676,
@@ -1410,76 +1410,6 @@
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/abe04fb5-5a82-45e9-b078-cb622c9eb278/",
       "region": "fr",
-      "reward_url": null
-    },
-    {
-      "id": 5706,
-      "title": "Pumpkin Jack",
-      "status": 1,
-      "cost": 900,
-      "type": 2,
-      "image": "https://dlcdnwebimgs.asus.com/gain/1748d7c4-6fb7-45d2-b91d-43a2f5cd98f8/",
-      "region": "global",
-      "reward_url": null
-    },
-    {
-      "id": 5806,
-      "title": "Fallout 4",
-      "status": 4,
-      "cost": 1800,
-      "type": 2,
-      "image": "https://dlcdnwebimgs.asus.com/gain/e4883312-46b5-46c5-95e4-2c5779f5eda0/",
-      "region": "global",
-      "reward_url": null
-    },
-    {
-      "id": 5807,
-      "title": "Gori: Cuddly Carnage",
-      "status": 1,
-      "cost": 650,
-      "type": 2,
-      "image": "https://dlcdnwebimgs.asus.com/gain/549881c8-d299-4a08-84d0-b63eb22f86d3/",
-      "region": "global",
-      "reward_url": null
-    },
-    {
-      "id": 6022,
-      "title": "Indiana Jones and the Great Circle",
-      "status": 4,
-      "cost": 2100,
-      "type": 2,
-      "image": "https://dlcdnwebimgs.asus.com/gain/23e7cc8b-a9d9-41b3-a123-af2416c9e792/",
-      "region": "global",
-      "reward_url": null
-    },
-    {
-      "id": 6023,
-      "title": "Art of Rally",
-      "status": 1,
-      "cost": 750,
-      "type": 2,
-      "image": "https://dlcdnwebimgs.asus.com/gain/9bb3a702-d2a2-47ff-a106-63562828f883/",
-      "region": "global",
-      "reward_url": null
-    },
-    {
-      "id": 6024,
-      "title": "Copycat",
-      "status": 1,
-      "cost": 600,
-      "type": 2,
-      "image": "https://dlcdnwebimgs.asus.com/gain/fad286ee-2379-4cbe-a380-d55f72106572/",
-      "region": "global",
-      "reward_url": null
-    },
-    {
-      "id": 8123,
-      "title": "ROG 20th VVIP kit",
-      "status": 9,
-      "cost": 6000,
-      "type": 3,
-      "image": "https://dlcdnwebimgs.asus.com/gain/381435b8-5118-4033-b004-aa349abff89b/",
-      "region": "global",
       "reward_url": null
     },
     {
