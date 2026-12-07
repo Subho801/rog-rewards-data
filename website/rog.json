@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T16:59:23.321061+00:00",
-  "count": 705,
+  "updated": "2026-12-07T16:59:37.788997+00:00",
+  "count": 704,
   "items": [
     {
       "id": 2676,
@@ -3889,16 +3889,6 @@
       "cost": 300,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/c3aac4fe-7f6d-4f41-9fb1-680b9211d296/",
-      "region": "pl",
-      "reward_url": null
-    },
-    {
-      "id": 8172,
-      "title": "ROG 20th Anniversary Football",
-      "status": 1,
-      "cost": 1000,
-      "type": 3,
-      "image": "https://dlcdnwebimgs.asus.com/gain/88755541-a8f1-4b8b-9f55-abbdab79f6d3/",
       "region": "pl",
       "reward_url": null
     },
