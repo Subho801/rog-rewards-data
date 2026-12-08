@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T13:15:16.925469+00:00",
-  "count": 731,
+  "updated": "2026-12-08T13:17:23.359303+00:00",
+  "count": 732,
   "items": [
     {
       "id": 2676,
@@ -6389,6 +6389,16 @@
       "cost": 800,
       "type": 3,
       "image": "https://dlcdnwebimgs.asus.com/gain/96a66c24-01d6-4783-a625-34d4b2a7de1d/",
+      "region": "ua-ua",
+      "reward_url": null
+    },
+    {
+      "id": 8182,
+      "title": "Парасолька ROG",
+      "status": 1,
+      "cost": 1800,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/7c355b90-572a-430d-a70f-068a56b1bc23/",
       "region": "ua-ua",
       "reward_url": null
     },
