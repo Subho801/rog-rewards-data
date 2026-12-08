@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T08:42:22.187631+00:00",
-  "count": 715,
+  "updated": "2026-12-08T09:01:26.031682+00:00",
+  "count": 725,
   "items": [
     {
       "id": 2676,
@@ -679,6 +679,26 @@
       "cost": 600,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/4b5d96f9-37f1-478f-a39d-a6da071a065d/",
+      "region": "ea",
+      "reward_url": null
+    },
+    {
+      "id": 8163,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/220888cd-967b-4fb3-a4ab-6615c4852b00/",
+      "region": "ea",
+      "reward_url": null
+    },
+    {
+      "id": 8165,
+      "title": "BloodRush: Undying Wish",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c703123b-2bb8-4e42-8e44-fd6a397d61f5/",
       "region": "ea",
       "reward_url": null
     },
@@ -3193,6 +3213,26 @@
       "reward_url": null
     },
     {
+      "id": 8173,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/0e8c7618-82e0-4fc8-bd7f-79f7a07ace68/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 8174,
+      "title": "BloodRush: Undying Wish",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/6d8c2272-2260-45bd-a62b-fb4420c9fec4/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
       "id": 237,
       "title": "Ghostrunner",
       "status": 3,
@@ -3559,6 +3599,26 @@
       "cost": 600,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/aa1ca2aa-8ffc-4dd4-8e60-fa64a5e43365/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 8156,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/647179ff-f97b-4070-8516-6a2dcaa8d4d7/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 8157,
+      "title": "BloodRush: Undying Wish",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/3a90d6f4-653d-471a-8c03-93a7ef4bf130/",
       "region": "ph",
       "reward_url": null
     },
@@ -4839,6 +4899,26 @@
       "cost": 600,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/eb54f73c-2176-4525-a9f7-9356c4dceb6e/",
+      "region": "ru",
+      "reward_url": null
+    },
+    {
+      "id": 8133,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5736db29-c2f4-4820-9878-492b39d667ea/",
+      "region": "ru",
+      "reward_url": null
+    },
+    {
+      "id": 8134,
+      "title": "BloodRush: Undying Wish",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/08ead459-7796-4025-adbe-9f556bc6fcf5/",
       "region": "ru",
       "reward_url": null
     },
@@ -7149,6 +7229,26 @@
       "cost": 600,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/4a511d7d-432c-4dbd-80f8-600668d06a00/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 8148,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ca38002d-42ee-429b-b73d-f01eb608174e/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 8149,
+      "title": "BloodRush: Undying Wish",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/4c5652c9-a70e-4125-93ba-ddecb87220ff/",
       "region": "za",
       "reward_url": null
     }
