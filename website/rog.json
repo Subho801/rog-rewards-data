@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T10:35:59.440999+00:00",
-  "count": 729,
+  "updated": "2026-12-08T10:38:02.029967+00:00",
+  "count": 728,
   "items": [
     {
       "id": 2676,
@@ -79,16 +79,6 @@
       "cost": 1200,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/9be9525f-356d-4f2e-a457-6156afb804f0/",
-      "region": "ca-en",
-      "reward_url": null
-    },
-    {
-      "id": 5993,
-      "title": "20th Anniversary ROG Pillows",
-      "status": 3,
-      "cost": 1800,
-      "type": 3,
-      "image": "https://dlcdnwebimgs.asus.com/gain/c11bf200-92f0-4038-88a4-bc1b098a8151/",
       "region": "ca-en",
       "reward_url": null
     },
