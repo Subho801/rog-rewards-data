@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T18:57:52.652413+00:00",
+  "updated": "2026-12-08T18:57:54.456707+00:00",
   "count": 745,
   "items": [
     {
@@ -1255,7 +1255,7 @@
     {
       "id": 8154,
       "title": "\"Ugly\" Game ",
-      "status": 1,
+      "status": 3,
       "cost": 900,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/cea70ecd-54b0-4082-bbf8-22f2ffd98893/",
@@ -4075,7 +4075,7 @@
     {
       "id": 8126,
       "title": "Zimowe Dropy: gry na STEAM. Co kilka dni kolejny zrzut!",
-      "status": 3,
+      "status": 1,
       "cost": 300,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/867c613f-dce3-43c2-8e22-85355e52135b/",
