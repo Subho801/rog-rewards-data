@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T08:31:21.078010+00:00",
-  "count": 713,
+  "updated": "2026-12-08T08:38:15.737411+00:00",
+  "count": 714,
   "items": [
     {
       "id": 2676,
@@ -559,6 +559,16 @@
       "cost": 600,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/7c9515e9-1485-49b3-89cc-74e8dcdbc845/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 8179,
+      "title": "Exkluzivní mikina ROG k 20. výročí",
+      "status": 1,
+      "cost": 3500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/4d616dfe-d445-44cd-ae14-4601b657447d/",
       "region": "cz",
       "reward_url": null
     },
