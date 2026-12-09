@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T08:38:45.810816+00:00",
-  "count": 750,
+  "updated": "2026-12-09T08:40:50.350718+00:00",
+  "count": 748,
   "items": [
     {
       "id": 2676,
@@ -5030,26 +5030,6 @@
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/08ead459-7796-4025-adbe-9f556bc6fcf5/",
       "region": "ru",
-      "reward_url": null
-    },
-    {
-      "id": 5712,
-      "title": "Pumpkin Jack",
-      "status": 3,
-      "cost": 900,
-      "type": 2,
-      "image": "https://dlcdnwebimgs.asus.com/gain/75892d06-c299-43e4-84b4-ee35fec7dcd6/",
-      "region": "sa-ar",
-      "reward_url": null
-    },
-    {
-      "id": 5835,
-      "title": "Fallout 4",
-      "status": 3,
-      "cost": 1800,
-      "type": 2,
-      "image": "https://dlcdnwebimgs.asus.com/gain/780b8979-a33c-4080-b0ab-246abdb0c3b3/",
-      "region": "sa-ar",
       "reward_url": null
     },
     {
