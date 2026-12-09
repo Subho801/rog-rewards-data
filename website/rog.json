@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T03:27:44.046902+00:00",
-  "count": 747,
+  "updated": "2026-12-09T05:54:20.725804+00:00",
+  "count": 748,
   "items": [
     {
       "id": 2676,
@@ -6359,6 +6359,16 @@
       "cost": 600,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/8143dc9d-dfd6-42e9-a6df-f33c83f020bf/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 8164,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/90900a17-7793-4882-b49f-d89e1802245d/",
       "region": "tr",
       "reward_url": null
     },
