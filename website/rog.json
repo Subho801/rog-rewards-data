@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T08:35:59.624538+00:00",
-  "count": 747,
+  "updated": "2026-12-10T08:40:14.827104+00:00",
+  "count": 746,
   "items": [
     {
       "id": 2676,
@@ -4139,16 +4139,6 @@
       "cost": 2100,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/95d7f706-1548-41cb-b6fe-1c0e65c437ca/",
-      "region": "ro",
-      "reward_url": null
-    },
-    {
-      "id": 5005,
-      "title": "Rucsac ROG BP1501G Holographic Edition",
-      "status": 3,
-      "cost": 6000,
-      "type": 3,
-      "image": "https://dlcdnwebimgs.asus.com/gain/e3a192fd-fe65-43e1-a2b3-dda769ab4886/",
       "region": "ro",
       "reward_url": null
     },
