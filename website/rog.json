@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T13:50:29.927584+00:00",
-  "count": 748,
+  "updated": "2026-12-11T16:00:26.852875+00:00",
+  "count": 749,
   "items": [
     {
       "id": 2676,
@@ -4139,6 +4139,16 @@
       "cost": 1000,
       "type": 3,
       "image": "https://dlcdnwebimgs.asus.com/gain/88755541-a8f1-4b8b-9f55-abbdab79f6d3/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 8186,
+      "title": "Warhammer 40,000: Dawn of War IV",
+      "status": 1,
+      "cost": 2200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/63794935-b667-4bae-84ad-889b7674f919/",
       "region": "pl",
       "reward_url": null
     },
