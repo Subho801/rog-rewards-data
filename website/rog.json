@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T06:32:47.253986+00:00",
-  "count": 721,
+  "updated": "2026-12-11T06:33:31.641233+00:00",
+  "count": 746,
   "items": [
     {
       "id": 2676,
@@ -7210,6 +7210,256 @@
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/98855759-34fd-44a5-828c-9ceec7e9e839/",
       "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 5190,
+      "title": "ROG Coin Pouch",
+      "status": 1,
+      "cost": 650,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/3c8afbcf-3f5f-426f-99b7-c797069be200/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5193,
+      "title": "ROG Lanyard",
+      "status": 1,
+      "cost": 650,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ae167677-2ab9-403d-ae95-500cf2c06a72/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5312,
+      "title": "ROG Mini Collectable Omni",
+      "status": 3,
+      "cost": 400,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/91340191-0459-4cfb-b201-86be3d8a9d87/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5313,
+      "title": "ROG Mini Collectable Headset",
+      "status": 1,
+      "cost": 400,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5725fe94-de62-43da-9aad-e7f3b7f74515/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5314,
+      "title": "ROG Mini Collectable Gaming Monitor",
+      "status": 1,
+      "cost": 400,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ee41ea6e-c409-4750-86bf-1d6baeb71924/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5315,
+      "title": "ROG Mini Collectable Mouse",
+      "status": 1,
+      "cost": 400,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c547beba-6662-4cae-a854-6472a0ba32c1/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5316,
+      "title": "ROG Mini Collectable Ally X",
+      "status": 1,
+      "cost": 400,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/361730a0-4fd1-4ab8-b87f-a98c6a4101d2/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5506,
+      "title": "20th Anniversary Mug ",
+      "status": 1,
+      "cost": 1200,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/b8378837-b204-44cd-9d15-10c1907c9d45/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5775,
+      "title": "Pumpkin Jack",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/4d0dd742-8baf-4099-8443-dd1136b45d26/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5810,
+      "title": "Fallout 4",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/18d04887-3db5-45b1-ab7f-92af36237e2d/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5811,
+      "title": "Gori: Cuddly Carnage",
+      "status": 1,
+      "cost": 650,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/75c0a6ce-208f-4de3-af2a-ceec701a424b/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5819,
+      "title": "ROG Headset Stand",
+      "status": 1,
+      "cost": 1600,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/56a39c81-1101-4437-874c-16d07ab51d79/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5849,
+      "title": "ROG 20th Anniversary Pillow",
+      "status": 1,
+      "cost": 2100,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/b1bf37d0-781a-4600-83ac-946e58f0d652/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5970,
+      "title": "20th Anniversary Pin Set",
+      "status": 4,
+      "cost": 450,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/624565f0-8fdc-433f-9155-613ba7b0b8c1/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5971,
+      "title": "20th Anniversary Insulated Tumbler",
+      "status": 4,
+      "cost": 1600,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/bf241e21-7c36-4248-99f6-1da68a230529/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5972,
+      "title": "OMNI Hangpal",
+      "status": 4,
+      "cost": 1400,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/adc709d8-731a-436e-b0d9-ba5b989e1b8c/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5973,
+      "title": "20th Anniversary SAGA OMNI",
+      "status": 4,
+      "cost": 2000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ae5bb5b7-a17b-47ec-a9e4-cdfe0038916d/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5975,
+      "title": "20th Anniversary Sticker Pack",
+      "status": 1,
+      "cost": 350,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/2a7c1a3c-243d-4011-abd4-72a2ca0b0bce/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5976,
+      "title": "Onimusha: Way of the Sword Game Codes",
+      "status": 4,
+      "cost": 2400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/7ef47fd8-916f-4437-9f02-0ad52bc8e277/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5977,
+      "title": "Limited Edition ROG 3D Lamp",
+      "status": 1,
+      "cost": 650,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/3933def2-eb1a-49b3-886b-72b39f1d5182/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 6038,
+      "title": "Indiana Jones and the Great Circle",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/6b370beb-df6e-44e8-9573-673a94066994/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 6039,
+      "title": "Art of Rally",
+      "status": 1,
+      "cost": 750,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ffb3b440-64da-46ae-81e8-b175a480cd24/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 6040,
+      "title": "Copycat",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/4a511d7d-432c-4dbd-80f8-600668d06a00/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 8148,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ca38002d-42ee-429b-b73d-f01eb608174e/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 8149,
+      "title": "BloodRush: Undying Wish",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/4c5652c9-a70e-4125-93ba-ddecb87220ff/",
+      "region": "za",
       "reward_url": null
     }
   ]
