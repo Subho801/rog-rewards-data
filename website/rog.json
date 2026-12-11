@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T06:43:16.029112+00:00",
-  "count": 700,
+  "updated": "2026-12-11T06:43:16.299279+00:00",
+  "count": 746,
   "items": [
     {
       "id": 2676,
@@ -5880,6 +5880,466 @@
       "type": 3,
       "image": "https://dlcdnwebimgs.asus.com/gain/0c6f0c3c-424b-4a0e-b9bd-d0340b36d0f2/",
       "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 1415,
+      "title": "ROG Ally yastık",
+      "status": 3,
+      "cost": 2500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/2f0fce24-050d-4a6a-ac35-e1142ccd6f1e/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 2687,
+      "title": "Monster Hunter Wilds",
+      "status": 4,
+      "cost": 4000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/76aede4a-84d8-480e-8df5-e26b7c191eb7/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 2739,
+      "title": "Like a Dragon 8",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f197b180-f757-49bf-98c0-7d1fd0c5b939/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 2740,
+      "title": "Metaphor: ReFantazio",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/dc4baf92-cadb-4e3c-ac35-a5ff0d1b9c52/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 2764,
+      "title": "Persona 3 Reload",
+      "status": 3,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/90707d6f-e1b9-44b7-905c-cffd6b81eae0/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 2850,
+      "title": "Dune: Awakening",
+      "status": 3,
+      "cost": 2000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c6d881cb-0b91-40b7-9d12-ebfdaaaba82c/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 2853,
+      "title": "Murky Divers",
+      "status": 1,
+      "cost": 2000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f979fe23-9c38-4f93-ac08-f1e16de3d5bb/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 4886,
+      "title": "30 Dolarlık Oyun Kodu",
+      "status": 3,
+      "cost": 6000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/8eab9256-20fa-49bd-86c1-aca65c401984/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 4903,
+      "title": "10 Dolar Global hediye kartı",
+      "status": 3,
+      "cost": 2000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/38e80576-3cac-4941-9c0d-15affed557a8/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 4904,
+      "title": "5 Dolar Global hediye kartı",
+      "status": 3,
+      "cost": 1000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/7505f012-5758-4496-8354-765b27dcd452/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5021,
+      "title": "ROG T-Shirt-Beyaz",
+      "status": 1,
+      "cost": 4000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/46172943-7915-4cad-9cce-222bde0ba553/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5022,
+      "title": "ROG T-Shirt-Beyaz-2",
+      "status": 1,
+      "cost": 4000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/6c64843a-3348-41c2-81ec-e0d77fc1417b/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5023,
+      "title": "ROG Black tshirt",
+      "status": 1,
+      "cost": 4000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c8bf2aad-95ca-4587-b653-f4d9e5046b40/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5024,
+      "title": "ROG Black tshirt-2",
+      "status": 1,
+      "cost": 4000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/989cc6f2-3a85-4ae4-8f42-eb2a7dfca2b8/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5025,
+      "title": "ROG - Sweatshirt Black",
+      "status": 1,
+      "cost": 5000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/02fe81ed-e731-42ef-83db-1f8db596136b/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5026,
+      "title": "ROG - Sweatshirt Black-02",
+      "status": 1,
+      "cost": 5000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a0703265-1aaf-46df-8812-f3864dd958a5/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5027,
+      "title": "ROG Şapka",
+      "status": 1,
+      "cost": 3000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ca348309-d186-4722-873f-8d3047bb157b/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5030,
+      "title": "TeamROG Hediye Kutusu-01",
+      "status": 1,
+      "cost": 15000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/caae1644-d1ae-4833-827b-4da118c2da41/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5075,
+      "title": "Mystery Bundle (rastgele 5 oyun kazan)",
+      "status": 1,
+      "cost": 1000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/7129a664-ac71-4cb4-9df7-a614df93253e/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5246,
+      "title": "ROG Pouch",
+      "status": 3,
+      "cost": 1000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/d6070bdf-c3f6-4901-aca7-f010ef780a27/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5247,
+      "title": "ROG Defter",
+      "status": 3,
+      "cost": 1500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f2c76e0c-b213-4278-b6fd-35ba6570fe92/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5248,
+      "title": "ROG Poker(İskambil Kağıdı)",
+      "status": 3,
+      "cost": 1000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/6c8c3000-2273-402c-8758-bcb89be32742/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5249,
+      "title": "ROG Alışveriş Çantası",
+      "status": 1,
+      "cost": 1500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/78256dcb-e2b6-4804-9556-429533e75cd7/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5250,
+      "title": "ROG Black T-Shirt-new",
+      "status": 1,
+      "cost": 2000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ca18e1cc-3f58-4631-b8f9-8d7b1504c8f5/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5796,
+      "title": "Starfield",
+      "status": 3,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/bcdbc0e1-1f0b-4d28-9491-eafe27920125/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5797,
+      "title": "Pumpkin Jack",
+      "status": 1,
+      "cost": 1000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a3bd3182-1a14-4b95-9307-c2205677dd6b/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5798,
+      "title": "Knock'em Out",
+      "status": 10,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/101ee0f0-26bc-40c5-8c56-e88100c58d89/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5828,
+      "title": "Fallout 4 ",
+      "status": 1,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e4a1fe51-8344-4bd3-a78c-0afd5797064e/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5829,
+      "title": "Gori Cuddly Carnage",
+      "status": 1,
+      "cost": 650,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/66515675-76c5-4337-a202-9cde0c8bb5a3/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5857,
+      "title": "ROG 20. Yıl Futbol Topu",
+      "status": 3,
+      "cost": 2500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a59ce70e-dcc2-4eba-bb90-a53d6bba64cd/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5863,
+      "title": "20. Yıl t-shirt",
+      "status": 1,
+      "cost": 5000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f15cc174-6a1b-4436-bd97-3f1e551d99df/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5864,
+      "title": "20. Yıl Hediye kutusu",
+      "status": 1,
+      "cost": 16000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/92da82ff-6ce6-4740-aec0-dcccaa09df1e/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5865,
+      "title": "ROG 2O. Yıl Termos",
+      "status": 3,
+      "cost": 6500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f100226c-d983-4e59-8ad2-998ba75af31b/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5866,
+      "title": "ROG SAGA OMNI HANG PAL-30cm",
+      "status": 1,
+      "cost": 8000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c47111f7-af3a-4b19-b46d-48a2d09905c6/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5867,
+      "title": "ROG SAGA OMNI HANG PAL- 100cm",
+      "status": 1,
+      "cost": 21000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/0a382c8a-9bd6-4483-b17b-ee5114d501aa/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5868,
+      "title": "ROG SAGA OMNI ACTION FIGURE",
+      "status": 1,
+      "cost": 7000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/70848b9f-a2c6-4534-a1fd-85205b9b127a/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5869,
+      "title": "ROG OMNI MINI 6'lı figür",
+      "status": 1,
+      "cost": 15000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/7df746fd-09ef-4661-bea2-5753ef9df055/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5886,
+      "title": "ROG 20.Yil Mousepad",
+      "status": 3,
+      "cost": 1500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ec362cd2-36fa-441a-bb40-1cd44fcd163e/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5887,
+      "title": "ROG Elite Termos",
+      "status": 3,
+      "cost": 2000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f8ac6b5e-a90c-4001-94a4-5238a9ea8dae/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5935,
+      "title": "Vampire Crawlers",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/3edd3424-4f49-48c9-95b3-c270c06bb823/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 8150,
+      "title": "Escape from Playtime",
+      "status": 10,
+      "cost": 1000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/b47934be-8e3c-45d9-b12a-d07e6cec8ac4/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 8151,
+      "title": "Indiana Jones and the Great Circle",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/9cd7a7f2-78a5-4369-9738-81c0a75eed63/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 8152,
+      "title": "Art of Rally",
+      "status": 1,
+      "cost": 750,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/0fcae3a2-e541-4ffc-b279-2fc37c3c828c/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 8153,
+      "title": "Copycat",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/8143dc9d-dfd6-42e9-a6df-f33c83f020bf/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 8164,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/90900a17-7793-4882-b49f-d89e1802245d/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 8183,
+      "title": "BloodRush: Undying Wish",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/b22df426-94c9-463d-93c0-a1b3c53e8358/",
+      "region": "tr",
       "reward_url": null
     },
     {
