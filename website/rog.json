@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T16:00:26.852875+00:00",
-  "count": 749,
+  "updated": "2026-12-12T04:23:08.981603+00:00",
+  "count": 751,
   "items": [
     {
       "id": 2676,
@@ -139,6 +139,26 @@
       "cost": 1800,
       "type": 3,
       "image": "https://dlcdnwebimgs.asus.com/gain/1676c92b-e21d-4384-8a67-438380df79c3/",
+      "region": "ca-en",
+      "reward_url": null
+    },
+    {
+      "id": 8124,
+      "title": "$38 World of Warcraft Gift Card",
+      "status": 1,
+      "cost": 2400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/fbcd4c57-3000-4c00-889f-2d3ecfacbce6/",
+      "region": "ca-en",
+      "reward_url": null
+    },
+    {
+      "id": 8125,
+      "title": "$10 Tim Hortons Gift Card",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/517a8fbe-e637-413a-99d8-246fdfcec5ce/",
       "region": "ca-en",
       "reward_url": null
     },
