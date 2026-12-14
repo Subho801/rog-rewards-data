@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T11:02:29.514173+00:00",
-  "count": 753,
+  "updated": "2026-12-14T13:13:20.916432+00:00",
+  "count": 751,
   "items": [
     {
       "id": 2676,
@@ -6423,16 +6423,6 @@
       "reward_url": null
     },
     {
-      "id": 2847,
-      "title": "Murky Divers",
-      "status": 3,
-      "cost": 900,
-      "type": 2,
-      "image": "https://dlcdnwebimgs.asus.com/gain/2d03022b-1fb0-42b0-a8c5-41a09f52054e/",
-      "region": "ua-ua",
-      "reward_url": null
-    },
-    {
       "id": 5646,
       "title": "Панама ROG",
       "status": 1,
@@ -6529,16 +6519,6 @@
       "cost": 900,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/e8a2e9d6-c2a3-4239-b769-fea0d86a00b3/",
-      "region": "ua-ua",
-      "reward_url": null
-    },
-    {
-      "id": 8137,
-      "title": "BloodRush: Undying Wish",
-      "status": 3,
-      "cost": 600,
-      "type": 2,
-      "image": "https://dlcdnwebimgs.asus.com/gain/1ac7c3da-d542-462c-8b24-0b25d7c330f3/",
       "region": "ua-ua",
       "reward_url": null
     },
