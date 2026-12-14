@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T09:10:40.214928+00:00",
-  "count": 752,
+  "updated": "2026-12-14T09:10:47.137420+00:00",
+  "count": 751,
   "items": [
     {
       "id": 2676,
@@ -7289,16 +7289,6 @@
       "cost": 650,
       "type": 3,
       "image": "https://dlcdnwebimgs.asus.com/gain/ae167677-2ab9-403d-ae95-500cf2c06a72/",
-      "region": "za",
-      "reward_url": null
-    },
-    {
-      "id": 5312,
-      "title": "ROG Mini Collectable Omni",
-      "status": 3,
-      "cost": 400,
-      "type": 3,
-      "image": "https://dlcdnwebimgs.asus.com/gain/91340191-0459-4cfb-b201-86be3d8a9d87/",
       "region": "za",
       "reward_url": null
     },
