@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T06:27:06.975480+00:00",
-  "count": 748,
+  "updated": "2026-12-14T06:28:06.026368+00:00",
+  "count": 751,
   "items": [
     {
       "id": 2676,
@@ -5060,6 +5060,36 @@
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/08ead459-7796-4025-adbe-9f556bc6fcf5/",
       "region": "ru",
+      "reward_url": null
+    },
+    {
+      "id": 6032,
+      "title": "Indiana Jones and the Great Circle",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ee3d6d12-c497-434b-9a35-0dced6ee436e/",
+      "region": "sa-ar",
+      "reward_url": null
+    },
+    {
+      "id": 8144,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/88628006-1452-4bea-b91d-384dba7cab10/",
+      "region": "sa-ar",
+      "reward_url": null
+    },
+    {
+      "id": 8145,
+      "title": "BloodRush: Undying Wish",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/14ada895-4559-4efd-947c-31f95d360332/",
+      "region": "sa-ar",
       "reward_url": null
     },
     {
