@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T08:00:16.389298+00:00",
-  "count": 752,
+  "updated": "2026-12-14T08:01:21.340270+00:00",
+  "count": 751,
   "items": [
     {
       "id": 2676,
@@ -1609,16 +1609,6 @@
       "cost": 0,
       "type": 3,
       "image": "https://dlcdnwebimgs.asus.com/gain/9f201935-5f2d-4ab7-a2c0-caa6b1f004ee/",
-      "region": "global",
-      "reward_url": null
-    },
-    {
-      "id": 8187,
-      "title": "December Elite sweepstakes (Elite pillow)",
-      "status": 4,
-      "cost": 0,
-      "type": 3,
-      "image": "https://dlcdnwebimgs.asus.com/gain/2ec3a46d-6a78-4b5b-98de-8d20cdbc3b50/",
       "region": "global",
       "reward_url": null
     },
