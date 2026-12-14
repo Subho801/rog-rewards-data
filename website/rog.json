@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T10:01:44.899847+00:00",
-  "count": 751,
+  "updated": "2026-12-14T10:15:58.570521+00:00",
+  "count": 752,
   "items": [
     {
       "id": 2676,
@@ -1289,6 +1289,16 @@
       "cost": 600,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/51278c41-7d06-48ba-a77e-44000621faa6/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 8190,
+      "title": "5 USD Steam code (USA Region)",
+      "status": 1,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/071d0a4e-e92c-4546-8e96-260c919687f5/",
       "region": "eg-en",
       "reward_url": null
     },
