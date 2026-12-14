@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T10:17:58.564012+00:00",
-  "count": 752,
+  "updated": "2026-12-14T10:28:32.374770+00:00",
+  "count": 751,
   "items": [
     {
       "id": 2676,
@@ -1609,16 +1609,6 @@
       "cost": 900,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/1eccf4ea-98c6-4ef7-8c32-5739f38adcad/",
-      "region": "global",
-      "reward_url": null
-    },
-    {
-      "id": 8160,
-      "title": "(Announcement only) November Elite sweepstakes winner",
-      "status": 1,
-      "cost": 0,
-      "type": 3,
-      "image": "https://dlcdnwebimgs.asus.com/gain/9f201935-5f2d-4ab7-a2c0-caa6b1f004ee/",
       "region": "global",
       "reward_url": null
     },
