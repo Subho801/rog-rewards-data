@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T03:00:16.441963+00:00",
-  "count": 753,
+  "updated": "2026-12-15T12:57:04.169893+00:00",
+  "count": 752,
   "items": [
     {
       "id": 2676,
@@ -99,16 +99,6 @@
       "cost": 900,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/8341acf7-cf0d-41f9-8c61-aa2cf7dbd814/",
-      "region": "ca-en",
-      "reward_url": null
-    },
-    {
-      "id": 6020,
-      "title": "ROG 20th Anniversary Figurines",
-      "status": 3,
-      "cost": 1500,
-      "type": 3,
-      "image": "https://dlcdnwebimgs.asus.com/gain/ac81458b-2dd6-42f7-b4db-28f990205262/",
       "region": "ca-en",
       "reward_url": null
     },
