@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T11:30:33.314732+00:00",
-  "count": 751,
+  "updated": "2026-12-16T11:36:25.570706+00:00",
+  "count": 752,
   "items": [
     {
       "id": 2676,
@@ -1329,6 +1329,16 @@
       "cost": 3000,
       "type": 3,
       "image": "https://dlcdnwebimgs.asus.com/gain/2c834e91-3791-4aef-8b75-47a33239de24/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 8197,
+      "title": "ROG STRIX IMPACT III Wireless",
+      "status": 1,
+      "cost": 3000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/aeb966b0-5e32-4f71-b762-fa1f190bc7ac/",
       "region": "eg-en",
       "reward_url": null
     },
