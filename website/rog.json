@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T11:16:10.216391+00:00",
-  "count": 750,
+  "updated": "2026-12-16T11:30:33.314732+00:00",
+  "count": 751,
   "items": [
     {
       "id": 2676,
@@ -1319,6 +1319,16 @@
       "cost": 500,
       "type": 3,
       "image": "https://dlcdnwebimgs.asus.com/gain/a0c9bf30-efa7-46d1-a5b8-e93805f67e6d/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 8196,
+      "title": "TUF Gaming K3 GN II Gaming keyboard",
+      "status": 1,
+      "cost": 3000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/2c834e91-3791-4aef-8b75-47a33239de24/",
       "region": "eg-en",
       "reward_url": null
     },
