@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T10:08:04.488413+00:00",
-  "count": 754,
+  "updated": "2026-12-17T11:34:08.258689+00:00",
+  "count": 755,
   "items": [
     {
       "id": 2676,
@@ -2369,6 +2369,16 @@
       "cost": 1000,
       "type": 3,
       "image": "https://dlcdnwebimgs.asus.com/gain/43739e5d-ac73-472b-951a-01494d86ca6f/",
+      "region": "in",
+      "reward_url": null
+    },
+    {
+      "id": 8201,
+      "title": "ROG Elite Sipper ",
+      "status": 10,
+      "cost": 1100,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/82025fcb-76d6-495e-a45a-b1425622cd02/",
       "region": "in",
       "reward_url": null
     },
