@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T08:53:09.930082+00:00",
-  "count": 753,
+  "updated": "2026-12-17T08:55:17.322045+00:00",
+  "count": 754,
   "items": [
     {
       "id": 2676,
@@ -2359,6 +2359,16 @@
       "cost": 500,
       "type": 3,
       "image": "https://dlcdnwebimgs.asus.com/gain/117b6824-29c1-4d1a-907d-a13afba09136/",
+      "region": "in",
+      "reward_url": null
+    },
+    {
+      "id": 8200,
+      "title": "ROG Elite Bottle ",
+      "status": 10,
+      "cost": 1000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/43739e5d-ac73-472b-951a-01494d86ca6f/",
       "region": "in",
       "reward_url": null
     },
