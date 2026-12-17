@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T11:34:08.258689+00:00",
-  "count": 755,
+  "updated": "2026-12-17T12:44:02.725073+00:00",
+  "count": 756,
   "items": [
     {
       "id": 2676,
@@ -4409,6 +4409,16 @@
       "cost": 1500,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/ebd3f6a1-0deb-45f1-bec4-98947d43ec46/",
+      "region": "ro",
+      "reward_url": null
+    },
+    {
+      "id": 8202,
+      "title": "Bundle 1 2026",
+      "status": 1,
+      "cost": 1500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/6c2b5932-7e80-4c00-8a1b-3e1cf9c54429/",
       "region": "ro",
       "reward_url": null
     },
