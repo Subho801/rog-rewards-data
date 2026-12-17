@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T11:36:25.570706+00:00",
-  "count": 752,
+  "updated": "2026-12-17T08:53:09.930082+00:00",
+  "count": 753,
   "items": [
     {
       "id": 2676,
@@ -2349,6 +2349,16 @@
       "cost": 600,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/7850f9eb-ba19-42d2-80c4-b2406accad02/",
+      "region": "in",
+      "reward_url": null
+    },
+    {
+      "id": 8199,
+      "title": "ROG Elite Mug ",
+      "status": 10,
+      "cost": 500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/117b6824-29c1-4d1a-907d-a13afba09136/",
       "region": "in",
       "reward_url": null
     },
