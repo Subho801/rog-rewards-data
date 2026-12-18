@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T11:41:18.871029+00:00",
-  "count": 760,
+  "updated": "2026-12-18T14:05:25.834266+00:00",
+  "count": 761,
   "items": [
     {
       "id": 2676,
@@ -4179,6 +4179,16 @@
       "cost": 2500,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/a7bc2ae0-d5c2-4d43-9d37-d6435e97e0ff/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 8110,
+      "title": "kontroler ROG Raikiri Pro",
+      "status": 3,
+      "cost": 3500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c6f4cf47-caaf-448e-8eb2-4dfca165269d/",
       "region": "pl",
       "reward_url": null
     },
