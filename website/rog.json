@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T10:38:34.611115+00:00",
-  "count": 760,
+  "updated": "2026-12-18T10:39:02.425264+00:00",
+  "count": 759,
   "items": [
     {
       "id": 2676,
@@ -3819,16 +3819,6 @@
       "cost": 600,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/1894fa99-9355-4d80-9c0e-0cd6c03980d5/",
-      "region": "pl",
-      "reward_url": null
-    },
-    {
-      "id": 4879,
-      "title": "Karta podarunkowa GoGift o wartości 10 USD",
-      "status": 3,
-      "cost": 1200,
-      "type": 2,
-      "image": "https://dlcdnwebimgs.asus.com/gain/a44abd17-9732-4729-a039-ec02ad059e0f/",
       "region": "pl",
       "reward_url": null
     },
