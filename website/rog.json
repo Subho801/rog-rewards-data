@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T18:55:19.307466+00:00",
-  "count": 759,
+  "updated": "2026-12-18T10:38:34.611115+00:00",
+  "count": 760,
   "items": [
     {
       "id": 2676,
@@ -3810,6 +3810,16 @@
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/3a90d6f4-653d-471a-8c03-93a7ef4bf130/",
       "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 4878,
+      "title": "5 USD Global gift card 2025",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/1894fa99-9355-4d80-9c0e-0cd6c03980d5/",
+      "region": "pl",
       "reward_url": null
     },
     {
