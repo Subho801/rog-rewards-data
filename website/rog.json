@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T03:49:35.718474+00:00",
-  "count": 762,
+  "updated": "2026-12-21T09:08:37.561883+00:00",
+  "count": 760,
   "items": [
     {
       "id": 2676,
@@ -113,16 +113,6 @@
       "reward_url": null
     },
     {
-      "id": 8103,
-      "title": "Copycat",
-      "status": 3,
-      "cost": 500,
-      "type": 2,
-      "image": "https://dlcdnwebimgs.asus.com/gain/d60978ad-504a-481d-a66f-76fdb8a35929/",
-      "region": "ca-en",
-      "reward_url": null
-    },
-    {
       "id": 8104,
       "title": "ROG Pillows-20th Anniversary Edition",
       "status": 1,
@@ -139,16 +129,6 @@
       "cost": 2400,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/fbcd4c57-3000-4c00-889f-2d3ecfacbce6/",
-      "region": "ca-en",
-      "reward_url": null
-    },
-    {
-      "id": 8125,
-      "title": "$10 Tim Hortons Gift Card",
-      "status": 3,
-      "cost": 600,
-      "type": 2,
-      "image": "https://dlcdnwebimgs.asus.com/gain/517a8fbe-e637-413a-99d8-246fdfcec5ce/",
       "region": "ca-en",
       "reward_url": null
     },
