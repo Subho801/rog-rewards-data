@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T09:08:37.561883+00:00",
-  "count": 760,
+  "updated": "2026-12-21T16:03:15.340916+00:00",
+  "count": 761,
   "items": [
     {
       "id": 2676,
@@ -4439,6 +4439,16 @@
       "cost": 2500,
       "type": 3,
       "image": "https://dlcdnwebimgs.asus.com/gain/b3f22fec-0386-4b8e-af22-8f5787481a9a/",
+      "region": "ro",
+      "reward_url": null
+    },
+    {
+      "id": 8213,
+      "title": "Rucsac ASUS TUF",
+      "status": 1,
+      "cost": 4000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/20ea58bb-609c-4a08-a2e3-de3937ced351/",
       "region": "ro",
       "reward_url": null
     },
