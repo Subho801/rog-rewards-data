@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T16:03:15.340916+00:00",
-  "count": 761,
+  "updated": "2026-12-21T16:20:49.127485+00:00",
+  "count": 762,
   "items": [
     {
       "id": 2676,
@@ -6969,6 +6969,16 @@
       "cost": 2100,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/5e01e6a4-3540-4420-a7dc-68900e926596/",
+      "region": "us",
+      "reward_url": null
+    },
+    {
+      "id": 8214,
+      "title": "Phantom Blade 0 Digital Deluxe Edition",
+      "status": 1,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/736d9a3a-ce8b-4369-a781-ea833be3c7f9/",
       "region": "us",
       "reward_url": null
     },
