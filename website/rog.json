@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T18:46:43.805304+00:00",
-  "count": 761,
+  "updated": "2026-12-22T18:48:53.666710+00:00",
+  "count": 762,
   "items": [
     {
       "id": 2676,
@@ -129,6 +129,16 @@
       "cost": 2400,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/fbcd4c57-3000-4c00-889f-2d3ecfacbce6/",
+      "region": "ca-en",
+      "reward_url": null
+    },
+    {
+      "id": 8209,
+      "title": "$15 Cineplex Gift Card",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a80f08ed-dced-44c6-b172-6c41efe554fa/",
       "region": "ca-en",
       "reward_url": null
     },
