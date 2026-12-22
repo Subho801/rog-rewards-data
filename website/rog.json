@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T20:33:50.240392+00:00",
-  "count": 764,
+  "updated": "2026-12-22T20:34:18.477202+00:00",
+  "count": 765,
   "items": [
     {
       "id": 2676,
@@ -6999,6 +6999,16 @@
       "cost": 2100,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/fd8c9509-3931-497c-8499-43633717d897/",
+      "region": "us",
+      "reward_url": null
+    },
+    {
+      "id": 8216,
+      "title": "The Elder Scrolls IV: Oblivion Remastered",
+      "status": 1,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/33a858ac-104c-4153-b72b-aa0650b01435/",
       "region": "us",
       "reward_url": null
     },
