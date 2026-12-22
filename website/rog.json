@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T18:48:53.666710+00:00",
-  "count": 762,
+  "updated": "2026-12-22T18:50:57.715508+00:00",
+  "count": 764,
   "items": [
     {
       "id": 2676,
@@ -149,6 +149,26 @@
       "cost": 800,
       "type": 3,
       "image": "https://dlcdnwebimgs.asus.com/gain/14df14e0-fb37-47a9-9cbf-725a13b645db/",
+      "region": "ca-en",
+      "reward_url": null
+    },
+    {
+      "id": 8211,
+      "title": "Ugly- Game codes",
+      "status": 1,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/cd66efa2-31c2-4cc7-b24b-89aa3f4613a3/",
+      "region": "ca-en",
+      "reward_url": null
+    },
+    {
+      "id": 8212,
+      "title": "BloodRush: Undying Wish -Game Code",
+      "status": 1,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/99ce3554-cc26-4003-8a37-f8d00993f523/",
       "region": "ca-en",
       "reward_url": null
     },
