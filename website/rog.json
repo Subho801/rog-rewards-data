@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T15:12:06.575398+00:00",
-  "count": 766,
+  "updated": "2026-12-23T15:13:53.693792+00:00",
+  "count": 767,
   "items": [
     {
       "id": 2676,
@@ -4989,6 +4989,16 @@
       "cost": 1000,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/29f46d07-27c5-435f-81c6-4e9ca0e050f3/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 8218,
+      "title": "BloodRush: Undying Wish",
+      "status": 1,
+      "cost": 700,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/3bc2976c-f5cf-4bf7-af1d-81d913ae20bf/",
       "region": "rs-en",
       "reward_url": null
     },
