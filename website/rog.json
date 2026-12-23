@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T15:13:53.693792+00:00",
-  "count": 767,
+  "updated": "2026-12-23T18:57:01.542321+00:00",
+  "count": 768,
   "items": [
     {
       "id": 2676,
@@ -3129,6 +3129,16 @@
       "cost": 600,
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/25d133b7-7735-47eb-9f14-57748383b7ae/",
+      "region": "mx",
+      "reward_url": null
+    },
+    {
+      "id": 8219,
+      "title": "Calcetas ROG-Christmas Edition",
+      "status": 10,
+      "cost": 360,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e9ab2f3e-3b0f-4057-a7ee-24dc67a655d2/",
       "region": "mx",
       "reward_url": null
     },
