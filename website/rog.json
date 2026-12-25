@@ -1,5 +1,6846 @@
 {
-  "updated": "2026-12-25T17:22:16.581739+00:00",
-  "count": 0,
-  "items": []
+  "updated": "2026-12-25T18:29:00.296873+00:00",
+  "count": 684,
+  "items": [
+    {
+      "id": 2676,
+      "title": "$50 Off Select ROG Products @ the ASUS Store",
+      "status": 1,
+      "cost": 2000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/00ae1c60-6ae8-423d-9e37-19b7ed50447e/",
+      "region": "ca-en",
+      "reward_url": null
+    },
+    {
+      "id": 5418,
+      "title": "Enjoy 5% off Games & Gift Cards at Eneba",
+      "status": 1,
+      "cost": 50,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e49cb54c-608d-4cf9-b4ae-7ae2c39c1d5a/",
+      "region": "ca-en",
+      "reward_url": null
+    },
+    {
+      "id": 5779,
+      "title": "Pumpkin Jack Game Code",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/eb4d8bf4-df71-47b4-adc4-7d7a280ba5b1/",
+      "region": "ca-en",
+      "reward_url": null
+    },
+    {
+      "id": 5859,
+      "title": "Fallout 4 ",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/6ae22f5f-06f3-43e0-ac51-0abcac8e3b51/",
+      "region": "ca-en",
+      "reward_url": null
+    },
+    {
+      "id": 5860,
+      "title": "Gori: Cuddly Carnage",
+      "status": 1,
+      "cost": 650,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/decb0a6a-082e-4ca2-8641-fb26fbba636a/",
+      "region": "ca-en",
+      "reward_url": null
+    },
+    {
+      "id": 5896,
+      "title": "$15 CAD Twitch gift card ",
+      "status": 1,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/1a62e5cc-b7e3-4739-9736-ac5f1bba3a56/",
+      "region": "ca-en",
+      "reward_url": null
+    },
+    {
+      "id": 5958,
+      "title": "$10 CAD Boston Pizza Gift Card",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/935052a8-c5cb-4a29-a983-dc8204d38389/",
+      "region": "ca-en",
+      "reward_url": null
+    },
+    {
+      "id": 5959,
+      "title": "$10 CAD Columbia Sportswear Gift Card",
+      "status": 1,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/9be9525f-356d-4f2e-a457-6156afb804f0/",
+      "region": "ca-en",
+      "reward_url": null
+    },
+    {
+      "id": 5999,
+      "title": "$10 CAD Uber Eats Gift Card",
+      "status": 1,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5e60d44d-78d1-47bb-a594-b34e9f128a57/",
+      "region": "ca-en",
+      "reward_url": null
+    },
+    {
+      "id": 6001,
+      "title": "$10 CAD Uber Eats Gift Card",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/8341acf7-cf0d-41f9-8c61-aa2cf7dbd814/",
+      "region": "ca-en",
+      "reward_url": null
+    },
+    {
+      "id": 8102,
+      "title": "Art of Rally",
+      "status": 1,
+      "cost": 1000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/830baace-4ecc-49ae-9df1-d4a2c3fbd1cd/",
+      "region": "ca-en",
+      "reward_url": null
+    },
+    {
+      "id": 8104,
+      "title": "ROG Pillows-20th Anniversary Edition",
+      "status": 1,
+      "cost": 1800,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/1676c92b-e21d-4384-8a67-438380df79c3/",
+      "region": "ca-en",
+      "reward_url": null
+    },
+    {
+      "id": 8124,
+      "title": "$38 World of Warcraft Gift Card",
+      "status": 1,
+      "cost": 2400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/fbcd4c57-3000-4c00-889f-2d3ecfacbce6/",
+      "region": "ca-en",
+      "reward_url": null
+    },
+    {
+      "id": 8209,
+      "title": "$15 Cineplex Gift Card",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a80f08ed-dced-44c6-b172-6c41efe554fa/",
+      "region": "ca-en",
+      "reward_url": null
+    },
+    {
+      "id": 8210,
+      "title": "ROG Rope Bag",
+      "status": 1,
+      "cost": 800,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/14df14e0-fb37-47a9-9cbf-725a13b645db/",
+      "region": "ca-en",
+      "reward_url": null
+    },
+    {
+      "id": 8211,
+      "title": "Ugly- Game codes",
+      "status": 1,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/cd66efa2-31c2-4cc7-b24b-89aa3f4613a3/",
+      "region": "ca-en",
+      "reward_url": null
+    },
+    {
+      "id": 8212,
+      "title": "BloodRush: Undying Wish -Game Code",
+      "status": 1,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/99ce3554-cc26-4003-8a37-f8d00993f523/",
+      "region": "ca-en",
+      "reward_url": null
+    },
+    {
+      "id": 1503,
+      "title": "ROG příruční kufr",
+      "status": 1,
+      "cost": 5000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5411ca12-16ee-4296-beb7-0e2faeee946f/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 1505,
+      "title": "ROG Ally polštář",
+      "status": 3,
+      "cost": 1500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/6bfaf26c-0c61-4c5c-9d99-68ff234e4db3/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 2568,
+      "title": "ROG čistící souprava",
+      "status": 3,
+      "cost": 600,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/2716e75e-61b4-4f40-9c53-1d81295c67d3/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 2569,
+      "title": "ROG šroubovák",
+      "status": 3,
+      "cost": 600,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/12c00ae8-70fd-4018-8d7b-5b816d611ae4/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 2605,
+      "title": "ROG Sheath",
+      "status": 3,
+      "cost": 1000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/880c81e1-6cb4-4e23-8e52-cb209fbd9b33/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 2639,
+      "title": "Podepsaná ROG karticka od Sterakdaryho",
+      "status": 1,
+      "cost": 500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/8de8ce9f-626d-444d-af43-79db0f909604/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 2663,
+      "title": "Sleva 500 czk na ASUS e-shop",
+      "status": 1,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/4224a268-1ba1-4066-93d8-5a700291173e/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 2714,
+      "title": "Like a dragon 8",
+      "status": 1,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5994e63c-f308-4447-902b-6732ca9f24dd/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 2716,
+      "title": "Metaphor: ReFantazio",
+      "status": 1,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/187c5df2-2710-42ff-ac03-2cf2f6d325e9/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 2767,
+      "title": "Persona 3 Reload",
+      "status": 1,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/9d6f87b2-853c-481e-9e89-0cb2885a510f/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 5150,
+      "title": "Sniper Elite: Resistance",
+      "status": 4,
+      "cost": 1500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/2d70bd65-8d09-4245-a861-074793db614c/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 5216,
+      "title": "ROG notebook",
+      "status": 1,
+      "cost": 1500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/9dee7a8e-ea2b-42bc-bae8-12bfb61f1322/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 5217,
+      "title": "ROG shopping bag",
+      "status": 1,
+      "cost": 1500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/4785bd24-8a63-495d-a9f5-20d4dc1ef132/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 5218,
+      "title": "ROG lanyard",
+      "status": 1,
+      "cost": 650,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/54ab6b01-1942-41cb-a9cc-ae52b55f92b3/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 5521,
+      "title": "Pragmata herní kód",
+      "status": 3,
+      "cost": 3500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/1bee13ad-aa7a-4818-8dbe-ccaf2b31a9ea/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 5545,
+      "title": "10 USD Global dárková karta",
+      "status": 1,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/cb85758e-8c5e-4e7d-83e8-904ef37d2ecb/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 5603,
+      "title": "5 USD Global dárková karta ",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/7a1a48ce-341e-4015-b61e-f3a36ef1607c/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 5604,
+      "title": "5 USD Global dárková karta ",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a92ef1b3-c1f7-47a1-9ffb-f9d6c366b714/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 5605,
+      "title": "5 USD Global dárková karta ",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/8f8b7250-6de7-4cb3-b1e3-88aefc43b4f9/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 5606,
+      "title": "10 USD Global dárková karta ",
+      "status": 1,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/76c5e175-a1e3-4384-bda6-8f9d0bdf74a2/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 5607,
+      "title": "10 USD Global dárková karta ",
+      "status": 1,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e6fb09df-8cf6-48f7-9b79-f6980afe54e4/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 5608,
+      "title": "10 USD Global dárková karta ",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/44033af2-bf97-47db-8022-f0cf78ea9f65/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 5759,
+      "title": "Starfield",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/74a9c31c-5962-4ca9-879e-02f8fe7d720a/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 5760,
+      "title": "Pumpkin Jack",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/fe1b4026-a90d-49e3-915d-3131000adc6b/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 5761,
+      "title": "Knock´em Out",
+      "status": 3,
+      "cost": 300,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/496ab377-f2a2-46d3-a497-c83f29c375b2/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 5839,
+      "title": "Fallout 4",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/d15f408c-b746-44c6-859a-dfd32b2eb1c4/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 5840,
+      "title": "Gori: Cuddly Carnage",
+      "status": 1,
+      "cost": 650,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/1f39b272-d845-47e5-8267-34dc8c28e010/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 5870,
+      "title": "ROG 20. výročí tumblr",
+      "status": 1,
+      "cost": 2000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/7afa5f29-02eb-46c3-9c62-412cdcdc66ff/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 5872,
+      "title": "ROG 20. výročí tričko",
+      "status": 1,
+      "cost": 1700,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/2454eb80-8a30-4660-80a4-b8d475ed723e/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 5874,
+      "title": "ROG 20. výročí sponky",
+      "status": 1,
+      "cost": 600,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/3fc690b6-e02a-4aa3-9125-74fde5e867b8/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 5876,
+      "title": "ROG 20. výročí míč",
+      "status": 1,
+      "cost": 3700,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/9b536017-f39b-415c-a8e1-a6423b653129/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 5878,
+      "title": "ROG 20. výročí balónky",
+      "status": 1,
+      "cost": 400,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/079fc451-ec5e-4a32-9cdf-d1033a3a6189/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 5880,
+      "title": "ROG 20. výročí dárkový box",
+      "status": 1,
+      "cost": 5000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/adc531bf-6ae8-48bf-9403-b71805e08520/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 5882,
+      "title": "ROG 20. výročí samolepky",
+      "status": 1,
+      "cost": 500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a01ce9cd-a5e1-41aa-bfc4-cda5117fb53b/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 5921,
+      "title": "Vampire Crawlers",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/15739244-7787-4214-a3b3-47c33356f229/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 5978,
+      "title": "Onimusha: Way of the Sword ",
+      "status": 1,
+      "cost": 2400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/0b107993-0ec1-4bbb-a1bf-17c4ca9ff123/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 8095,
+      "title": "Indiana Jones and the Great Circle",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/b7e24630-ac3f-4bde-b547-483730ac463e/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 8096,
+      "title": "Art of Rally",
+      "status": 1,
+      "cost": 750,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/253e5227-f230-426b-87a0-da4461b3f392/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 8097,
+      "title": "Copycat",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/7c67003c-75d1-438e-947f-3f2f3ed6f181/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 8175,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/d600a6d8-5171-4b54-b140-6bdecc3826a2/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 8176,
+      "title": "BloodRush: Undying Wish",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/7c9515e9-1485-49b3-89cc-74e8dcdbc845/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 8179,
+      "title": "Exkluzivní mikina ROG k 20. výročí",
+      "status": 1,
+      "cost": 3500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/4d616dfe-d445-44cd-ae14-4601b657447d/",
+      "region": "cz",
+      "reward_url": null
+    },
+    {
+      "id": 2715,
+      "title": "Monster Hunter Wilds",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/59c706f1-38f8-49dc-8e25-985094bcee5a/",
+      "region": "ea",
+      "reward_url": null
+    },
+    {
+      "id": 5128,
+      "title": "Mystery Bundle (get 5 games randomly)",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/8e68b953-34f7-455d-b968-b5c0463f30aa/",
+      "region": "ea",
+      "reward_url": null
+    },
+    {
+      "id": 5401,
+      "title": "Resident Evil Requiem Game Pass",
+      "status": 1,
+      "cost": 2500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c4af99f9-51ec-4be3-a65b-889b24baefa7/",
+      "region": "ea",
+      "reward_url": null
+    },
+    {
+      "id": 5459,
+      "title": "Mystery Bundle (get 5 random games)",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ad5b4e6b-0173-4e18-8d25-c3f8a5a811dd/",
+      "region": "ea",
+      "reward_url": null
+    },
+    {
+      "id": 5850,
+      "title": "Fallout 4",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/1f07e694-34c0-48ff-a4f3-a27c71a78018/",
+      "region": "ea",
+      "reward_url": null
+    },
+    {
+      "id": 5851,
+      "title": "Gori: Cuddly Carnage",
+      "status": 1,
+      "cost": 650,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ead681a9-a0fb-4cb5-91fc-8a606d0e454c/",
+      "region": "ea",
+      "reward_url": null
+    },
+    {
+      "id": 5930,
+      "title": "Vampire Crawlers",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/686e1afa-4b75-4740-9dbe-0c165af30d30/",
+      "region": "ea",
+      "reward_url": null
+    },
+    {
+      "id": 6012,
+      "title": "ESCAPE FROM PLAYTIME",
+      "status": 9,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/dc19ae78-ee2f-4427-9f8a-73196dac5c16/",
+      "region": "ea",
+      "reward_url": null
+    },
+    {
+      "id": 6060,
+      "title": "Indiana Jones and the Great Circle",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/3f1c9c2f-2133-4182-bbad-f0d9d4cfff9c/",
+      "region": "ea",
+      "reward_url": null
+    },
+    {
+      "id": 6062,
+      "title": "Art of Rally",
+      "status": 3,
+      "cost": 750,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/87a5c6cf-e979-487c-9d72-f16e7cd778c4/",
+      "region": "ea",
+      "reward_url": null
+    },
+    {
+      "id": 6065,
+      "title": "Copycat",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/4b5d96f9-37f1-478f-a39d-a6da071a065d/",
+      "region": "ea",
+      "reward_url": null
+    },
+    {
+      "id": 8163,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/220888cd-967b-4fb3-a4ab-6615c4852b00/",
+      "region": "ea",
+      "reward_url": null
+    },
+    {
+      "id": 8165,
+      "title": "BloodRush: Undying Wish",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c703123b-2bb8-4e42-8e44-fd6a397d61f5/",
+      "region": "ea",
+      "reward_url": null
+    },
+    {
+      "id": 2588,
+      "title": "New rewards - One Month PC Game Pass",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/2fe223cf-b3e3-467b-8e7b-5e142bd20a98/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 2685,
+      "title": "Monster Hunter Wilds",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/7ff9f70a-cba2-4a35-93ac-f614f58e439c/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 2724,
+      "title": "Like a dragon 8",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/d34ab636-5538-4156-a2bd-5a34ff136a44/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 2725,
+      "title": "Metaphor: ReFantazio",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/4409b0d0-2914-4f0d-aed6-b27285a88b1d/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 2761,
+      "title": "Persona 3 Reload",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/49043a0a-e100-46cc-9fa8-43c44af128bd/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 2779,
+      "title": "Doom The Dark Ages",
+      "status": 3,
+      "cost": 1500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/922d6329-2079-4a12-a8fd-4e0ca144a593/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 2839,
+      "title": "10 USD Global gift card",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/d0137ffa-957f-4d5d-b022-f38289f31a4b/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 2840,
+      "title": "5 USD Global gift card",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/41024294-3cdd-4a31-8a42-25c4ef7f5d94/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 4909,
+      "title": "5 USD Global gift card.",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5c59fba8-9a5a-4d6a-9518-0e9c93614b20/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 4910,
+      "title": "10 USD Global gift card.",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/af0a2df3-e420-4965-a5cb-708cf6ebca80/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 4984,
+      "title": "5 USD Global gift card..",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/bea4dfb3-68a8-47a7-95bf-25d6ac1718db/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 4985,
+      "title": "10 USD Global gift card..",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/fbdb1680-7c95-410a-a828-2687dacb46bb/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5045,
+      "title": "10 USD Global gift card...",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/9e453584-0a2a-46f2-8211-b3e11faf2447/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5046,
+      "title": "5 USD Global gift card...",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/46bb3c7d-c20e-48b9-9f01-cb403fcde4ab/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5085,
+      "title": "Mystery Bundle (get 5 games randomly)",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c2993664-2c7f-4cfb-a9bf-914a7d688de5/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5125,
+      "title": "ROG Fusion II 300",
+      "status": 3,
+      "cost": 3000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/43fae0f0-eacb-4197-b915-29c9233a35c9/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5129,
+      "title": "Balatro",
+      "status": 3,
+      "cost": 450,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e3b8087f-2276-47d2-8bc2-53290ee0ead4/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5130,
+      "title": "Sniper Elite: Resistance",
+      "status": 4,
+      "cost": 1500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e50d4c13-51df-4319-8030-d909e8b83a48/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5200,
+      "title": "Monster Hunter Wilds game code",
+      "status": 1,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/3fa13b38-1104-41ae-b0a6-161f297726f8/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5208,
+      "title": "ROG Elite Box",
+      "status": 3,
+      "cost": 3000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/06876a5e-7bd6-4f83-8f35-e66462be1157/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5209,
+      "title": "ASUS Warranty extension discount code ",
+      "status": 1,
+      "cost": 1500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/45ac7001-0f5f-4164-90ec-e96b70cfd242/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5277,
+      "title": "Share your ROG Setup and Win.",
+      "status": 3,
+      "cost": 0,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/bf13d926-04be-4d83-9847-46385dc2b7ea/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5430,
+      "title": "ROG Elite Ramadan box.",
+      "status": 3,
+      "cost": 1500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/98db9c5a-deca-476c-8566-f2628293467b/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5471,
+      "title": "Mystery Bundle (get 5 random games)",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/af7bb8e8-efc2-40e3-b5b9-dbab05e11d76/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5490,
+      "title": "ROG 20th Anniversary T-Shirt ",
+      "status": 3,
+      "cost": 1000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e44c593c-d361-491a-b027-7239d301c3b1/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5491,
+      "title": "ROG Omni Figure",
+      "status": 3,
+      "cost": 1000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/2d5e3892-ef75-44df-b7f3-6e05e0a7630e/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5492,
+      "title": "ROG cross bag",
+      "status": 3,
+      "cost": 1500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/836298a9-56dd-4be9-9873-62a01d004051/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5493,
+      "title": "ROG Waist bag",
+      "status": 3,
+      "cost": 1500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/00e4d3b0-fbab-45c7-a561-d0cab7ae3dc0/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5497,
+      "title": "ROG VIP Box",
+      "status": 3,
+      "cost": 2500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/2b9dfa65-756e-4b4f-a172-d5948052273e/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5501,
+      "title": "ROG Key chain",
+      "status": 3,
+      "cost": 900,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/3840e77d-53d1-4baa-8e37-b87d8f8359fe/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5537,
+      "title": "5 USD Global gift card*",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/d8bf6e46-dc8d-4fc6-a302-f6c34d896cdb/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5538,
+      "title": "10USD Global gift card*",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/0a5aec08-8f51-47d6-a662-fdfa19dfaf0c/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5635,
+      "title": "10USD Global gift card*.",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/3a8d32e2-f5b0-4ae3-b517-99bd407e3f70/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5636,
+      "title": "10USD Global gift card*..",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/bf3b9b4a-de77-4788-8c59-48755298bc6d/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5637,
+      "title": "10USD Global gift card*...",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/62b01937-559c-45bb-a6e1-b18d76cfdb50/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5638,
+      "title": "5 USD Global gift card.*",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/1bbf30cc-5cee-42ad-88f7-d7b06350db44/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5639,
+      "title": "5 USD Global gift card*--",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/8b82d5c9-4638-4beb-8d19-47b754eb009e/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5640,
+      "title": "5 USD Global gift card*..",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/64f19ccf-667b-4a69-b7e8-229987afaca3/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5642,
+      "title": "TUF Gaming H1 wired Headset",
+      "status": 3,
+      "cost": 3600,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/76dde045-d49e-43e6-abc0-aaf4a934ad01/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5643,
+      "title": "TUF Gaming K1 Keyboard",
+      "status": 3,
+      "cost": 4200,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/715236eb-bc55-4a25-ad56-dbd18420df1c/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5644,
+      "title": "TUF Gaming M4 Wired mouse",
+      "status": 1,
+      "cost": 5000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/6c4a2065-5325-4f86-a6a3-12e254242bb9/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5695,
+      "title": "ROG World Cup(Shaga3 Masr) T-Shirt",
+      "status": 3,
+      "cost": 1500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a1635bd6-c0ed-4e08-9c2c-5495e09c92ec/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5731,
+      "title": "Starfield",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/fb98f84d-f2a8-4195-bc2c-98a0f00d5036/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5732,
+      "title": "Pumpkin Jack",
+      "status": 3,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/3f729945-fa00-4cb3-a19b-36cb496ba864/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5733,
+      "title": "Knockem Out",
+      "status": 3,
+      "cost": 300,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/b9defffa-56f7-4518-80b8-5330f8e31102/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5837,
+      "title": "Fallout 4",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f889299f-71a3-4bb4-ba01-47a789abf8bf/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5838,
+      "title": "Gori Cuddly Carnage",
+      "status": 3,
+      "cost": 650,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c1f7acd4-4890-4495-92cc-113d9f89182d/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5927,
+      "title": "Vampire Crawlers",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/508c3752-af82-4127-baf4-a6b5b79f432d/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5943,
+      "title": "ROG Delta II",
+      "status": 1,
+      "cost": 10000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ed81a7cf-5010-4f01-aac6-d25e4448bab1/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5944,
+      "title": "ROG keris II ace.",
+      "status": 3,
+      "cost": 6000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/b0fa2814-6e0f-466d-b9db-84a98d374d55/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5945,
+      "title": "ROG KERIS Wireless Aimpoint mouse.",
+      "status": 1,
+      "cost": 8000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/0f760e9a-83b3-4085-857c-6a0b8f2141c9/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5981,
+      "title": "Onimusha Way of the Sword Game Codes",
+      "status": 3,
+      "cost": 2400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/6029f8e2-7699-4f65-8ab7-8885157a1918/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 5997,
+      "title": "Escape from Playtime game code",
+      "status": 1,
+      "cost": 1500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/bf0d52ee-5585-4857-8eec-8b15680353cf/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 6035,
+      "title": "Indiana Jones and the Great Circle",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f0b86403-8ac4-4c7c-b449-9bf799c45405/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 6036,
+      "title": "Copycat",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/0bc97593-af48-4075-8de0-22892368eeec/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 6037,
+      "title": "Art of Rally",
+      "status": 3,
+      "cost": 750,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/edf5f9c1-f0bd-4f4c-965a-81723fd5ea49/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 8154,
+      "title": "\"Ugly\" Game ",
+      "status": 3,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/cea70ecd-54b0-4082-bbf8-22f2ffd98893/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 8155,
+      "title": "BloodRush: Undying Wish Game",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/51278c41-7d06-48ba-a77e-44000621faa6/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 8190,
+      "title": "10 USD Steam code (USA Region)",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/071d0a4e-e92c-4546-8e96-260c919687f5/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 8191,
+      "title": "20 USD Steam code (USA Region)",
+      "status": 3,
+      "cost": 1000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/55aaa0bf-7675-46e0-8c3c-546cc37b39e9/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 8192,
+      "title": "50 USD Steam code (USA Region)",
+      "status": 3,
+      "cost": 1500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/89d03c96-b24d-4d2f-af3f-9c1a4fa6e9f0/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 8195,
+      "title": "ROG GPU Holder.",
+      "status": 3,
+      "cost": 500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a0c9bf30-efa7-46d1-a5b8-e93805f67e6d/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 8196,
+      "title": "TUF Gaming K3 GN II Gaming keyboard",
+      "status": 3,
+      "cost": 3000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/2c834e91-3791-4aef-8b75-47a33239de24/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 8197,
+      "title": "ROG STRIX IMPACT III Wireless",
+      "status": 3,
+      "cost": 3000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/aeb966b0-5e32-4f71-b762-fa1f190bc7ac/",
+      "region": "eg-en",
+      "reward_url": null
+    },
+    {
+      "id": 2799,
+      "title": "Savara",
+      "status": 9,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/502eb74d-7cb5-461f-805f-7e426d5b6eb2/",
+      "region": "fr",
+      "reward_url": null
+    },
+    {
+      "id": 5165,
+      "title": "Balatro ",
+      "status": 1,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e839cd67-c238-4c14-b174-aa27dc3bce89/",
+      "region": "fr",
+      "reward_url": null
+    },
+    {
+      "id": 5166,
+      "title": "Sniper Elite: Resistance",
+      "status": 3,
+      "cost": 1500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/1962ac84-722d-4b2a-a8cf-d803ae27dadb/",
+      "region": "fr",
+      "reward_url": null
+    },
+    {
+      "id": 5539,
+      "title": "10 USD GoGift global gift card",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5d50e6d1-ed63-4b6f-9c30-c4e8b9836591/",
+      "region": "fr",
+      "reward_url": null
+    },
+    {
+      "id": 5540,
+      "title": "5 USD GoGift global gift card",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/de8c551b-988f-417f-b99c-804967249e24/",
+      "region": "fr",
+      "reward_url": null
+    },
+    {
+      "id": 5595,
+      "title": "5 USD GoGift global gift card",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f9521f66-f6c3-44ae-980f-5d823d9d8621/",
+      "region": "fr",
+      "reward_url": null
+    },
+    {
+      "id": 5596,
+      "title": "5 USD GoGift global gift card",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/35f74ca2-e9db-473e-a312-f668434084b9/",
+      "region": "fr",
+      "reward_url": null
+    },
+    {
+      "id": 5599,
+      "title": "5 USD GoGift global gift card",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/8d9a26f4-e698-469f-aaff-f40cb3215ed0/",
+      "region": "fr",
+      "reward_url": null
+    },
+    {
+      "id": 5600,
+      "title": "10 USD GoGift global gift card",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e8cb26fc-3862-436e-96b8-6d54d4cbe0e4/",
+      "region": "fr",
+      "reward_url": null
+    },
+    {
+      "id": 5601,
+      "title": "10 USD GoGift global gift card",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/fa9c6c77-e641-40a6-a8c9-a71c10cdc931/",
+      "region": "fr",
+      "reward_url": null
+    },
+    {
+      "id": 5602,
+      "title": "10 USD GoGift global gift card",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5777b74e-6f04-420e-9f73-b6a588ff0813/",
+      "region": "fr",
+      "reward_url": null
+    },
+    {
+      "id": 5708,
+      "title": "Starfield",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/20581a17-6bc1-49f8-ab01-d01c75524d54/",
+      "region": "fr",
+      "reward_url": null
+    },
+    {
+      "id": 5710,
+      "title": "Pumpkin Jack",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/42c9df1e-3a29-4799-9139-dbf0ac98cfcf/",
+      "region": "fr",
+      "reward_url": null
+    },
+    {
+      "id": 5711,
+      "title": "Knock'em Out",
+      "status": 3,
+      "cost": 300,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/b675a450-db3c-4f98-bd69-1a875938527b/",
+      "region": "fr",
+      "reward_url": null
+    },
+    {
+      "id": 5808,
+      "title": "Fallout 4",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/6da3495e-7066-4562-ab60-005b403cc670/",
+      "region": "fr",
+      "reward_url": null
+    },
+    {
+      "id": 5809,
+      "title": "Gori: Cuddly Carnage",
+      "status": 1,
+      "cost": 650,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/dfda1236-9edf-4779-8896-4cd448a78f44/",
+      "region": "fr",
+      "reward_url": null
+    },
+    {
+      "id": 5919,
+      "title": "Vampire Crawlers",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/4a702e52-1ae3-40f4-989f-25f2b86ed8a2/",
+      "region": "fr",
+      "reward_url": null
+    },
+    {
+      "id": 6072,
+      "title": "Indiana Jones et le Cercle Ancien",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/86ea20e1-0af1-4d02-bee9-eaf60068a1df/",
+      "region": "fr",
+      "reward_url": null
+    },
+    {
+      "id": 6073,
+      "title": "art of rally",
+      "status": 1,
+      "cost": 750,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/16a47f7d-4ed4-4b75-bcac-9a4614d01b33/",
+      "region": "fr",
+      "reward_url": null
+    },
+    {
+      "id": 6074,
+      "title": "Copycat",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/abe04fb5-5a82-45e9-b078-cb622c9eb278/",
+      "region": "fr",
+      "reward_url": null
+    },
+    {
+      "id": 8130,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ee205c52-cd6e-42ad-8394-ca598fac090c/",
+      "region": "fr",
+      "reward_url": null
+    },
+    {
+      "id": 8132,
+      "title": "BloodRush: Undying Wish",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/53c88b46-46ba-40a8-932a-1116b0456947/",
+      "region": "fr",
+      "reward_url": null
+    },
+    {
+      "id": 2670,
+      "title": "Murky Divers Steam Kód",
+      "status": 1,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/40a5854b-d07b-4e87-8725-3c04e5908d8d/",
+      "region": "hu",
+      "reward_url": null
+    },
+    {
+      "id": 2695,
+      "title": "Monster Hunter Wilds",
+      "status": 1,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/bd52a162-ab87-4f3f-9bd9-3c782136942c/",
+      "region": "hu",
+      "reward_url": null
+    },
+    {
+      "id": 2728,
+      "title": "Like a dragon 8",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a79fd862-d2c1-492e-8c34-2ed63f577519/",
+      "region": "hu",
+      "reward_url": null
+    },
+    {
+      "id": 2729,
+      "title": "Metaphor: ReFantazio",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e455f055-9f31-4f82-b55f-01b6a0dc36b6/",
+      "region": "hu",
+      "reward_url": null
+    },
+    {
+      "id": 2866,
+      "title": "10 USD Global Gift Card",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/811ef529-427d-43fb-8d5f-a7894219acc4/",
+      "region": "hu",
+      "reward_url": null
+    },
+    {
+      "id": 5133,
+      "title": "Sniper Elite: Resistance",
+      "status": 4,
+      "cost": 1500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/8da9b125-6b27-4f84-b1a2-d1e8272e01f3/",
+      "region": "hu",
+      "reward_url": null
+    },
+    {
+      "id": 5571,
+      "title": "ROG 20th Pillow",
+      "status": 9,
+      "cost": 1600,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/8d67c5e4-8a6f-4bd7-8f69-b5a87d74801b/",
+      "region": "hu",
+      "reward_url": null
+    },
+    {
+      "id": 5777,
+      "title": "Starfield",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/3634f704-9c2a-46dc-8609-ace95acf0650/",
+      "region": "hu",
+      "reward_url": null
+    },
+    {
+      "id": 5782,
+      "title": "Pumpkin Jack",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/8aca0022-0362-40f2-8e9c-642827e934ec/",
+      "region": "hu",
+      "reward_url": null
+    },
+    {
+      "id": 5783,
+      "title": "Knock’em Out",
+      "status": 1,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/677ea489-10e0-4441-aedb-90a4a188d013/",
+      "region": "hu",
+      "reward_url": null
+    },
+    {
+      "id": 5784,
+      "title": "The Thing That Happened",
+      "status": 1,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/7f7af0a2-1f21-4858-8f2b-2372016f2502/",
+      "region": "hu",
+      "reward_url": null
+    },
+    {
+      "id": 5852,
+      "title": "Fallout 4",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/101ceb3d-7162-4014-9bc1-95842b70a1e4/",
+      "region": "hu",
+      "reward_url": null
+    },
+    {
+      "id": 5853,
+      "title": "Gori: Cuddly Carnage",
+      "status": 1,
+      "cost": 650,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/7d9b519d-abd2-496a-8479-797449af752a/",
+      "region": "hu",
+      "reward_url": null
+    },
+    {
+      "id": 5942,
+      "title": "Vampire Crawlers",
+      "status": 10,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/35a5fcb0-b8e0-442f-ba99-7c28ed143a81/",
+      "region": "hu",
+      "reward_url": null
+    },
+    {
+      "id": 7072,
+      "title": "Copycat",
+      "status": 1,
+      "cost": 750,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/b2ea0195-f437-4cdd-8f4b-f2efdae8ec71/",
+      "region": "hu",
+      "reward_url": null
+    },
+    {
+      "id": 7073,
+      "title": "Art of Rally",
+      "status": 1,
+      "cost": 1000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/2f3adb95-ccf0-4e18-918e-77856742ac5f/",
+      "region": "hu",
+      "reward_url": null
+    },
+    {
+      "id": 7074,
+      "title": "Indiana Jones and the Great Circle",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/8e68beab-2ae8-46fa-b521-8570a55eb028/",
+      "region": "hu",
+      "reward_url": null
+    },
+    {
+      "id": 8140,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c157618f-317a-4b49-9a0c-9bc59f1fd203/",
+      "region": "hu",
+      "reward_url": null
+    },
+    {
+      "id": 8141,
+      "title": "BloodRush: Undying Wish",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/cf922294-fff8-4869-b984-618cfa2f0fd6/",
+      "region": "hu",
+      "reward_url": null
+    },
+    {
+      "id": 1085,
+      "title": "Eiyuden Chronicle: Hundred Heroes",
+      "status": 4,
+      "cost": 1500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/d7e31019-d152-4e91-9337-90d30020f0f3/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 1144,
+      "title": "Elite Phone Straps ",
+      "status": 9,
+      "cost": 100,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/b6e718bf-c4da-4f28-9387-a0ce1fbcb75b/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 1179,
+      "title": "5 USD Global gift card",
+      "status": 3,
+      "cost": 200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/be8fcd69-110a-4548-a22b-20f9682db564/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 1180,
+      "title": "10 USD Global gift card",
+      "status": 3,
+      "cost": 400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5712df30-1041-4632-b6d6-1a6bb51e6863/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 1181,
+      "title": "Persona 5 Tactica",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/1b01e6e5-12ff-451b-8651-9310af1b87f1/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 1209,
+      "title": "Palworld",
+      "status": 3,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c0a8485c-e875-4b46-8420-115058b961c7/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 1225,
+      "title": "Dragons Dogma 2",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/b0e9ffd3-3fe0-4627-84d2-867cb2fa2d1a/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 1250,
+      "title": "Deathloop",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f0c4d440-b607-44f1-8be4-1e1ba506908e/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 1278,
+      "title": "Ghostwire: Tokyo ",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/dacc9f17-c75c-4130-bd99-5f722de508cc/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 1295,
+      "title": "Street fighter 6",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/421cddfe-b3c1-4844-957f-5ec76c23be57/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 1338,
+      "title": "Monster Hunter Rise",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5d47828d-dd0c-4644-8066-8958db8a84b8/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 2696,
+      "title": "Monster Hunter Wilds",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/aca1bde0-e2a5-48fc-9513-8b444310d93b/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 2734,
+      "title": "Like a dragon 8",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/19d167fa-ca17-46a4-be77-95558fa8881e/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 2735,
+      "title": "Metaphor: ReFantazio",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/9a04dcf2-2db6-408c-9488-26a20b87b2f5/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 2773,
+      "title": "Persona 3 Reload",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/6b8009f0-36cc-49e6-a2ba-9f3c45395b65/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 2815,
+      "title": "5 USD Global gift card",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ded9c26e-0fef-4284-9c85-3ab92bf543bf/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 2816,
+      "title": "10 USD Global gift card",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a4bea5e9-2e8b-45b6-b8a4-e8a4cff37ebf/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 5090,
+      "title": "Paket Misteri (dapatkan 5 game secara acak)",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/99a4337b-457b-40c7-a065-5d4e39b2bda2/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 5136,
+      "title": "Balatro",
+      "status": 3,
+      "cost": 450,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/1503d1ad-b5d3-4a0f-8a9b-4b6608b29504/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 5137,
+      "title": "Sniper Elite: Resistance",
+      "status": 4,
+      "cost": 1500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/325766e7-fce3-467a-be80-469591f7fc1c/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 5466,
+      "title": "Mystery Bundle (dapatkan 5 game acak)",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c4c34272-22c5-4628-a8bd-23271660f2af/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 5752,
+      "title": "Starfield",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f416f90a-2176-4327-a6b2-fae66da3a1d5/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 5753,
+      "title": "Pumpkin Jack",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5f73c923-c153-4b13-911a-3fb2cb25b63e/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 5754,
+      "title": "Knock'em Out",
+      "status": 3,
+      "cost": 300,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/3d9f513b-3e54-4e8a-817a-46728bdd89a0/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 5822,
+      "title": "Fallout 4",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/6b075a20-a0c7-4cba-af60-6e0f90b07b98/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 5823,
+      "title": "Gori: Cuddly Carnage",
+      "status": 1,
+      "cost": 650,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ded2a38c-1c1d-461e-b00f-63e47b6e1d74/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 5937,
+      "title": "Vampire Crawlers",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/8e57741f-8498-46ed-b945-eb6da67d0913/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 7075,
+      "title": "Indiana Jones and the Great Circle",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/26e27fab-e324-43e0-a1e0-a6cfa17e6551/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 7076,
+      "title": "Art of Rally",
+      "status": 1,
+      "cost": 750,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/eab9788a-30c4-4933-be4d-8c41409b79c3/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 7077,
+      "title": "Copycat",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5a14610d-7487-4d23-a3bb-35cb43192a06/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 8161,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a4c6734e-f6cf-4a5b-835d-aac30f2e4fdb/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 8162,
+      "title": "BloodRush: Undying Wish",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f55360ad-01ba-44bf-8a5f-f5461024c524/",
+      "region": "id",
+      "reward_url": null
+    },
+    {
+      "id": 2616,
+      "title": "Global Gift Card 5$ USD",
+      "status": 3,
+      "cost": 200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/6787c44b-2819-4577-85c6-2c9e239c445b/",
+      "region": "il",
+      "reward_url": null
+    },
+    {
+      "id": 2617,
+      "title": "Global Gift Card 10$ USD",
+      "status": 3,
+      "cost": 400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/1b34a35e-fda0-422d-a8be-5e1c2f9c4d5c/",
+      "region": "il",
+      "reward_url": null
+    },
+    {
+      "id": 2645,
+      "title": "תיקי גיימינג מעוצבים",
+      "status": 3,
+      "cost": 1000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/eac203d3-baa8-45b6-a61b-ab380f3d99fa/",
+      "region": "il",
+      "reward_url": null
+    },
+    {
+      "id": 2646,
+      "title": "מזוודת גיימינג לנסיעות",
+      "status": 3,
+      "cost": 1500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a73920f7-47c9-42c2-9305-e6023b8cf241/",
+      "region": "il",
+      "reward_url": null
+    },
+    {
+      "id": 991,
+      "title": "5 USD Global gift card",
+      "status": 3,
+      "cost": 200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/3e3392b7-5b71-462b-822a-ede6cdc8b190/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 1024,
+      "title": "World of Warships: Holiday version+",
+      "status": 1,
+      "cost": 100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/23a13420-7507-4eda-9c2a-4b9b2056711b/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 1067,
+      "title": "Enshrouded",
+      "status": 3,
+      "cost": 0,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f5562224-d7c6-4769-af9c-df59a9c99fe6/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 1142,
+      "title": "Eiyuden Chronicle: Hundred Heroes",
+      "status": 4,
+      "cost": 1500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/37ea1e5a-f57e-4091-bbcf-5366603a82a9/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 1167,
+      "title": "5 USD Global gift card_0411 release",
+      "status": 3,
+      "cost": 200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c7f9bfd9-df41-436f-956e-a08692d53706/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 1168,
+      "title": "10 USD Global gift card_0418 release",
+      "status": 3,
+      "cost": 400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/9f32d9a6-3785-4c89-91c7-c3b641c6b922/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 1184,
+      "title": "5 USD Global gift card_0710",
+      "status": 3,
+      "cost": 200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/7ba775f4-d713-47df-b241-390b3d991bb6/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 1185,
+      "title": "10 USD Global gift card_0710",
+      "status": 3,
+      "cost": 400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c554a4c5-c4f6-4033-9b79-ab96a0569e17/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 1186,
+      "title": "Persona 5 Tactica",
+      "status": 3,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/41ad94d7-c3d0-4451-9499-b7a7d6bc4f67/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 1214,
+      "title": "5 USD Global gift card_July",
+      "status": 3,
+      "cost": 200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/2c4f0d27-fc2e-4cb9-9ef0-996d8b404a81/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 1215,
+      "title": "10 USD GoGift global gift card_July",
+      "status": 3,
+      "cost": 400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/3c29123f-e719-45eb-907b-5e0eee251352/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 1222,
+      "title": "5 USD Global gift card_0813",
+      "status": 3,
+      "cost": 200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/fb5abea6-bd2a-4e0e-aa5d-4fc2f537ee6b/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 1223,
+      "title": "10 USD Global gift card_0813",
+      "status": 3,
+      "cost": 400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/34b8c1cf-7946-457a-bc93-efb3e3c5be9e/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 1224,
+      "title": "Dragons Dogma 2",
+      "status": 3,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/494ea4ba-bd9a-469a-9809-4bbbe59782ea/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 1242,
+      "title": "5 USD Global gift card_0828",
+      "status": 3,
+      "cost": 200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/7aa5dced-e352-45b0-9a03-be9770859261/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 1243,
+      "title": "10 USD Global gift card_0828",
+      "status": 3,
+      "cost": 400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a49f043e-3085-48ea-90c6-ba62b325e16d/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 1244,
+      "title": "Deathloop",
+      "status": 3,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/61527d6c-5fe5-47f3-a9e0-f24897d68350/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 1282,
+      "title": "Ghostwire",
+      "status": 3,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/408ae418-a567-4ae4-a9b1-8446b9ec34f2/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 1289,
+      "title": "Street fighter 6",
+      "status": 3,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f7cfec12-b12b-4a15-92e7-a1f155f8b279/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 1320,
+      "title": "5 USD Global gift card_1028",
+      "status": 3,
+      "cost": 200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/8c4676f6-ed77-429e-8482-c59db20be831/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 1321,
+      "title": "10 USD Global gift card_1028",
+      "status": 3,
+      "cost": 400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ff8dcd57-0307-4677-b59a-bafceea31369/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 1346,
+      "title": "Monster Hunter Rise",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ac4aef7e-688d-4cf0-a491-c075523f84ae/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 2544,
+      "title": "5 USD Global gift card_0122",
+      "status": 3,
+      "cost": 200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/b171d7f1-c735-417f-9c28-c7574d739ee9/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 2545,
+      "title": "10 USD Global gift card_0122",
+      "status": 3,
+      "cost": 400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f4b5916d-f217-420c-9074-7aaa0cf0c148/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 2674,
+      "title": "Monster Hunter Wilds",
+      "status": 3,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/beba57c9-a54c-4811-bf68-9c4cafb2db03/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 4882,
+      "title": "5 USD Global gift card_0716",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/4ebc5b50-75f3-4ed6-a859-d84aa2e557f1/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 4883,
+      "title": "10 USD Global gift card_0716",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e97ebe83-2df6-4c3c-9f21-9643df2e65a0/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 4911,
+      "title": "5 USD Global gift card_0805",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e84bad9c-ab71-4f0b-86aa-3e66e95d9081/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 4912,
+      "title": "10 USD Global gift card_0805",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/6652a8e2-1355-44ce-9a2f-27149a6b1362/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 5269,
+      "title": "5 USD Global gift card_251124",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/bb4695b8-87a4-46b1-8fe3-5059127f89f9/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 5456,
+      "title": "Mystery Bundle (get 5 random games)",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/7694eb6e-0bec-4e5f-9370-2d4035166e17/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 5531,
+      "title": "5 USD Global gift card_260519",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ec2df136-1a4e-4842-aca8-be07a52a8a11/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 5532,
+      "title": "10 USD Global gift card_260519",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/4fcd7b0e-2e0a-486b-9138-84c744e479a3/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 5616,
+      "title": "5 USD Global gift card_260610",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c496a458-b246-4c3b-9a1a-62a24226202e/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 5617,
+      "title": "5 USD Global gift card_260706",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/1126a52a-74b7-4926-9907-8784f600bf34/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 5618,
+      "title": "5 USD Global gift card_260720",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/427bea51-9b68-4075-b840-9f866c5974e1/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 5619,
+      "title": "10 USD Global gift card_260622",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/4c182b1b-0ddc-464e-a7ad-55bb7327893f/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 5620,
+      "title": "10 USD Global gift card_260629",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/56b5b275-e5e4-46ed-9987-405ba6efd8dc/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 5661,
+      "title": "Balatro",
+      "status": 3,
+      "cost": 450,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/4656792b-7965-4778-a37f-0a4ec3f05133/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 5947,
+      "title": "Fallout 4",
+      "status": 3,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/cf4e157c-6ea5-48ab-a0d7-30a49464948a/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 5948,
+      "title": "Gori: Cuddly Carnage",
+      "status": 1,
+      "cost": 650,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e3913b02-cf45-400d-8d86-5d29067c88ea/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 8142,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/40baf0af-de82-46a8-8505-79764e0f1aca/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 8143,
+      "title": "BloodRush: Undying Wish",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/51e690d7-24eb-4b57-8d12-712a9d6c7049/",
+      "region": "kr",
+      "reward_url": null
+    },
+    {
+      "id": 2564,
+      "title": "5 USD GoGift global card ",
+      "status": 3,
+      "cost": 200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/dd36e19c-9619-4691-b2f1-896f48abe952/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 2565,
+      "title": "10 USD GoGift global card ",
+      "status": 3,
+      "cost": 400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/bec0e2e2-180b-4f6c-963c-0d6475c1bbe5/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 2871,
+      "title": "5 USD GoGift Global Card",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/95a68709-a1f2-45b6-a06b-aad43a32d9d7/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 3871,
+      "title": "10 USD GoGift Global Card",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f707c1d0-d1ef-438a-9c2d-7ed4dd0b924e/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 4927,
+      "title": "5 USD GoGift global card",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/cabd6019-476b-4499-a195-3d9adc5af0ed/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 4928,
+      "title": "10 USD GoGift Global Card",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/1cba425e-5f33-4872-9a8b-91155fbbd024/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 5092,
+      "title": "Mystery Bundle (get 5 games randomly)",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/133a9ad4-2f16-4da3-87a1-f477913b143d/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 5126,
+      "title": "Balatro",
+      "status": 3,
+      "cost": 450,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f8ed7255-0ab8-46d1-95d9-7e04ea38987d/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 5127,
+      "title": "Sniper Elite: Resistance",
+      "status": 1,
+      "cost": 1500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a990deb2-6a63-408f-8e19-c25a15b1972c/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 5394,
+      "title": "5 USD GoGift Global Card",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/acdb3152-576f-4735-8539-65315a550cb6/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 5395,
+      "title": "5 USD GoGift Global Card",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/175ec353-eb35-4e8e-bae9-fe423cd136cd/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 5396,
+      "title": "10 USD GoGift Global Card",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/fff33793-ca80-4171-bf69-2332a9bd4b49/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 5397,
+      "title": "10 USD GoGift Global Card",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/4302b1a1-4b1f-491a-bb27-bf016e246e25/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 5563,
+      "title": "5 USD Global gift card",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5ac2e47d-9f68-4e2a-a653-9db97b380753/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 5564,
+      "title": "10 USD Global gift card",
+      "status": 1,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f6f81d71-cfd0-43c4-96d1-da24f8391670/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 5629,
+      "title": "5 USD Global gift card",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/69ff4c03-b072-438a-9b8f-f979daab6484/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 5630,
+      "title": "10 USD Global gift card",
+      "status": 1,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/21351e28-517e-428d-8aa0-b409665086db/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 5631,
+      "title": "10 USD Global gift card",
+      "status": 1,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/8cca896f-e7d5-4daf-b9d4-70b0d40e4788/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 5632,
+      "title": "5 USD Global gift card",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/774e9973-ef09-4acc-a755-d3a54b81dbbf/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 5633,
+      "title": "5 USD Global gift card",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a3d7974d-4e5e-46ae-a26f-59b4720b9d4b/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 5756,
+      "title": "Starfield ",
+      "status": 1,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/8104de40-d3e6-499e-8517-52293468935c/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 5757,
+      "title": "Pumpkin Jack",
+      "status": 4,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/d84f3d4e-3646-4d76-baf3-6d247e52049e/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 5758,
+      "title": "Knock'em Out",
+      "status": 3,
+      "cost": 300,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/1d8f5d54-b01e-4600-becc-fe2b756960f5/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 5813,
+      "title": "Fallout 4",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/04bb39b9-a6b2-4a00-838f-74929328b877/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 5815,
+      "title": "Gori: Cuddly Carnage",
+      "status": 1,
+      "cost": 650,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/6d56f404-8cf0-4729-a8b9-9832bbb4b9b0/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 5936,
+      "title": "Vampire Crawlers",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/73f44b5d-e703-42a3-ad35-6de6e19d3b20/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 6057,
+      "title": "Indiana Jones and the Great Circle",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/feac1c37-1e0c-4aa5-9461-402c59ab50aa/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 6058,
+      "title": "Art of Rally",
+      "status": 1,
+      "cost": 750,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/28952de0-e0e3-43c0-8c77-35d5c07bff13/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 6059,
+      "title": "Copycat",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e3db881a-ae72-4647-ba5a-94dbaa994e2a/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 8173,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/0e8c7618-82e0-4fc8-bd7f-79f7a07ace68/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 8174,
+      "title": "BloodRush: Undying Wish",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/6d8c2272-2260-45bd-a62b-fb4420c9fec4/",
+      "region": "my",
+      "reward_url": null
+    },
+    {
+      "id": 237,
+      "title": "Ghostrunner",
+      "status": 3,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/api/gain/2e11cc74-dcae-4d4d-9345-84e32d9d26ef/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 248,
+      "title": "Honey, I Joined a Cult",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/api/gain/60d2ce12-91fe-45dc-b4f2-5182679f0d63/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 279,
+      "title": "Placid Plastic Duck (Prerequisite Activity: Visit Placid Plastic Duck Steam page to redeem codes)",
+      "status": 3,
+      "cost": 100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/api/gain/9aaec3a5-6415-4cba-906a-1eaf9bc0a02e/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 320,
+      "title": "Crime Boss: Rockay City (Minimum tier required: Professional/ Prerequisite: Visit Epic Games page)",
+      "status": 4,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/api/gain/8deb70c9-4849-4e35-8a1d-180dcc9fa3b5/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 321,
+      "title": "Desktop Dungeons: Rewind (Prerequisite: Visit Desktop Dungeons: Rewind Steam page)",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/api/gain/740a2fc0-109e-4230-b118-455e60df9aa6/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 446,
+      "title": "5 USD GoGift global gift card",
+      "status": 3,
+      "cost": 200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/api/gain/aad928a5-9222-4a19-baed-da5b41fb88a9/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 447,
+      "title": "10 USD GoGift global gift card",
+      "status": 3,
+      "cost": 400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/api/gain/c999f3d4-4564-42f5-a3c9-4ff61a8ae63a/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 467,
+      "title": "Hogwarts Legacy",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/api/gain/6028baff-ce58-4981-9be7-5d1f544a51ca/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 477,
+      "title": "Core Keeper",
+      "status": 3,
+      "cost": 400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/api/gain/05066f0f-1123-4d5c-87cb-f1b7b8b7fb0f/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 510,
+      "title": "5 USD GoGift Global Gift Card",
+      "status": 3,
+      "cost": 200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/api/gain/a579e26e-e781-4562-aae1-1c1c32c9dea8/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 511,
+      "title": "10 USD GoGift Global Gift Card",
+      "status": 3,
+      "cost": 400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/api/gain/58887f97-9495-49b5-ba7c-4688b019dab1/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 765,
+      "title": "Play on the go game bundle",
+      "status": 3,
+      "cost": 400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/86aa97a3-d339-40f4-aae7-65e45221f032/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 802,
+      "title": "Sonic Superstars",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/77a3851f-1209-4b8e-acaf-5857c74ddc5b/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 1030,
+      "title": "High on life",
+      "status": 9,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f46d9cc4-cb10-40ab-aa86-0fb5e68796c6/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 1065,
+      "title": "Enshrouded",
+      "status": 9,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/99e23133-e300-4c43-979c-6d7df45e89de/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 1090,
+      "title": "Eiyuden Chronicle: Hundred Heroes",
+      "status": 4,
+      "cost": 1500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/b87ab020-bef6-4af3-bb8f-b0a305f88724/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 1195,
+      "title": "Persona 5 Tactica",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/103241c0-4cc2-4109-9a81-fa8a64f3addc/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 1237,
+      "title": "Dragons Dogma 2",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/4d1c1891-9149-422d-8bc8-f1ead8eb29ad/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 1256,
+      "title": "Deathloop",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/05e3b9bb-243e-492e-a8d3-385744f6547d/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 1301,
+      "title": "Ghostwire",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/2813e610-0e70-4736-b37a-6d015648f1f8/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 1303,
+      "title": "Street fighter 6",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/d2e591ea-2802-4d2c-97eb-ae7e514d5c89/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 1425,
+      "title": "Monster Hunter Rise",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/9a9ae3cb-f7f3-4bd1-b336-c95bc787da1b/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 2694,
+      "title": "Monster Hunter Wilds",
+      "status": 3,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f9d1047e-96aa-4ace-b7eb-9d11075ebfe2/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 4895,
+      "title": "10 USD Global gift card",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c77184f6-3f72-4ebb-a88d-9a1965bf1b5c/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 4896,
+      "title": "5 USD Global gift card",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c1e3d185-ea66-4ffc-b581-b5680abbdb71/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 5103,
+      "title": "Mystery Bundle (Randomly get 5 games)",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/554422ee-2a1c-48ac-b04a-52e80197d738/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 5683,
+      "title": "Balatro",
+      "status": 3,
+      "cost": 450,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/64592e62-b8bb-4e25-8fd3-08607f417044/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 5688,
+      "title": "Sniper Elite: Resistance",
+      "status": 1,
+      "cost": 1500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/679cc5aa-b4df-4c06-8a18-fd224c6cc4d7/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 5728,
+      "title": "Starfield",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/b703b21c-29e3-463c-b59e-6a5a9373a326/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 5729,
+      "title": "Pumpkin Jack",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/39f96383-7d52-4de1-b3cf-336247e2cd92/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 5730,
+      "title": "Knock'em Out",
+      "status": 3,
+      "cost": 300,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a7ac4f47-ce44-4e21-bb6d-23a2789e4fba/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 5843,
+      "title": "Fallout 4",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/8d859566-264f-44f5-929e-25564e06ca88/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 5844,
+      "title": "Gori: Cuddly Carnage",
+      "status": 1,
+      "cost": 650,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/2215401f-1a0d-4d85-9e51-5d2f28a84891/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 5920,
+      "title": "Vampire Crawlers",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/20d83c56-a355-40f3-9459-3824c0139b15/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 6053,
+      "title": "Indiana Jones and the Great Circle",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e2cd801e-def3-4742-a76d-03b1ae0a32bf/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 6054,
+      "title": "Art of Rally",
+      "status": 4,
+      "cost": 750,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/6df483c7-04f6-44c3-89af-9f79bb38ad81/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 6055,
+      "title": "Copycat",
+      "status": 4,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/aa1ca2aa-8ffc-4dd4-8e60-fa64a5e43365/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 8156,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/647179ff-f97b-4070-8516-6a2dcaa8d4d7/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 8157,
+      "title": "BloodRush: Undying Wish",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/3a90d6f4-653d-471a-8c03-93a7ef4bf130/",
+      "region": "ph",
+      "reward_url": null
+    },
+    {
+      "id": 4878,
+      "title": "5 USD Global gift card 2025",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/1894fa99-9355-4d80-9c0e-0cd6c03980d5/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 4962,
+      "title": "Mafia Old Country",
+      "status": 1,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/94d9fb91-3939-491f-a54b-3c3865cada65/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 5160,
+      "title": "Borderlands 4",
+      "status": 1,
+      "cost": 2000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/fbbe53b8-0d07-4ebd-bb20-50f216f89284/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 5237,
+      "title": "Battlefield 6",
+      "status": 1,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/4c368e8c-7cf4-4402-a0d0-6acce7cdcb76/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 5242,
+      "title": "The Outer Worlds 2",
+      "status": 1,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/2c18b227-8df3-4d6c-9e5e-8e9593d4c61d/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 5243,
+      "title": "Arc Raiders",
+      "status": 1,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/47893c89-e8a4-42a3-b307-05e69817053b/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 5352,
+      "title": "Survival Machine",
+      "status": 10,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/b11fcff7-9963-456d-8fbd-888caabf244e/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 5451,
+      "title": "Spellcasters Chronicles - Pakiet Fundatora ",
+      "status": 4,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c20a6081-4a15-41ad-accb-8a35a178c70b/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 5453,
+      "title": "Code Vein II",
+      "status": 10,
+      "cost": 2200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f07bb222-c9d0-47b7-abab-e45b0ac93047/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 5484,
+      "title": "Marathon",
+      "status": 1,
+      "cost": 1700,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/6888d290-bac5-4982-8d50-984c0884cd9e/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 5502,
+      "title": "Saszetka biodrowa ROG Ranger BC1001",
+      "status": 1,
+      "cost": 1500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/9da08860-7d6a-4baf-b2de-712d6a8c5539/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 5518,
+      "title": "Pragmata",
+      "status": 1,
+      "cost": 2200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ad2b1543-6aa8-4fe0-a04f-0996eba1e455/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 5529,
+      "title": "Karta podarunkowa Fortnite o wartości 200 zł",
+      "status": 1,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c617b769-c713-4081-8f20-51a88a90ab44/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 5530,
+      "title": "Karta podarunkowa Blizzard o wartości 100 zł",
+      "status": 9,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/6bff2003-9a50-438a-8b19-26ceac957e6e/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 5542,
+      "title": "Forza Horizon 6",
+      "status": 1,
+      "cost": 2200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/247e09f6-d5f5-4a18-9aa5-1e764eb62c7c/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 5543,
+      "title": "Mysz ROG Harpe Ace Aim Lab Edition ",
+      "status": 1,
+      "cost": 3800,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a061ee41-d935-44f6-bb39-85cb6e0ea79d/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 5738,
+      "title": "Starfield",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/306657e4-7cd8-4504-b976-b277f4c9a4c6/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 5739,
+      "title": "Pumpkin Jack",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/921a05f2-8146-47a9-bc7b-1e252daf7f48/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 5740,
+      "title": "Knock em Out",
+      "status": 3,
+      "cost": 300,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c5c7bc45-ce9c-4867-a1a3-dfaef4c1742b/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 5801,
+      "title": "Assassin's Creed Black Flag Resynced",
+      "status": 1,
+      "cost": 2500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/4e56fa76-443e-4232-9ac1-c71b2899839f/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 5820,
+      "title": "Fallout 4",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a2c813e3-de36-4472-bdb1-acdcdc556bb9/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 5821,
+      "title": "Gori: Cuddly Carnage",
+      "status": 1,
+      "cost": 650,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/faea6832-4d6a-40fd-87a4-4e92f89b7fc7/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 5854,
+      "title": "Path of Exile 2 wczesny dostęp ",
+      "status": 1,
+      "cost": 1400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/615ee694-a64c-4500-8fe2-b94aac25561f/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 5888,
+      "title": "Rabat 10% na zakup laptopa w oficjalnym sklepie ASUS",
+      "status": 1,
+      "cost": 100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a164ce28-29c3-4a2a-95c7-7ff02cd9f00d/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 5905,
+      "title": "The Blood of Dawnwalker",
+      "status": 1,
+      "cost": 2500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/750e32b7-1515-4812-9eb5-b6a37ac7600f/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 5939,
+      "title": "Onimusha: Way of the Sword",
+      "status": 1,
+      "cost": 2900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5b0ae9d7-fb4b-4486-8084-30a2b59f6e5a/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 5964,
+      "title": "CONTROL Resonant",
+      "status": 1,
+      "cost": 2400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/848e42ba-ff85-4603-8891-1f482704d33a/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 6005,
+      "title": "Valor Mortis",
+      "status": 1,
+      "cost": 1500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/fbdeb7ea-4141-462a-8232-4b244e47689e/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 6008,
+      "title": "Gears of War: E-Day",
+      "status": 1,
+      "cost": 2500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/39e49b66-7f70-46ca-ba0c-949a1b7bee40/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 6016,
+      "title": "World of Tanks: Konto premium i rezerwy osobiste",
+      "status": 1,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/6b17b0e3-6683-4273-912f-ffe1586c10a8/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 6017,
+      "title": "Phantom Blade Zero",
+      "status": 1,
+      "cost": 2000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/7b737844-772b-4c9c-9cfc-2bfbd97f3fa2/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 6019,
+      "title": "EA Sports FC 27",
+      "status": 1,
+      "cost": 2500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/43bfe474-dd2d-4be1-bb3b-cfbd01c88941/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 6026,
+      "title": "Indiana Jones i Wielki Krąg",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/36de9a1e-f3cf-4bc3-a9e5-50eb8d40b29c/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 6027,
+      "title": "Art of Rally",
+      "status": 1,
+      "cost": 750,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/24449113-c14f-477a-a0b2-2f1819eadbcd/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 6028,
+      "title": "Copycat",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a9e8e7fa-46f2-4639-8a52-8592a1a38b83/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 8078,
+      "title": "World of Tanks: Pakiet SDT-58 Vlkodav",
+      "status": 1,
+      "cost": 1000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f216c874-2547-4d81-bf9a-11ebc5c6eeab/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 8109,
+      "title": "Call of Duty: Modern Warfare 4",
+      "status": 1,
+      "cost": 2500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a7bc2ae0-d5c2-4d43-9d37-d6435e97e0ff/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 8110,
+      "title": "kontroler ROG Raikiri Pro",
+      "status": 3,
+      "cost": 3500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c6f4cf47-caaf-448e-8eb2-4dfca165269d/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 8126,
+      "title": "Zimowe Dropy: gry na STEAM. Co kilka dni kolejny zrzut!",
+      "status": 1,
+      "cost": 300,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/867c613f-dce3-43c2-8e22-85355e52135b/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 8127,
+      "title": "World of Tanks: Kod bonusowy na Operacje Świąteczne",
+      "status": 1,
+      "cost": 300,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c3aac4fe-7f6d-4f41-9fb1-680b9211d296/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 8138,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f8acf6be-03cb-41e5-a9bf-37af495f95c6/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 8139,
+      "title": "BloodRush: Undying Wish",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5595bef5-9282-4f33-88b0-4ccc66bac4c2/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 8172,
+      "title": "ROG 20th Anniversary Football",
+      "status": 1,
+      "cost": 1000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/88755541-a8f1-4b8b-9f55-abbdab79f6d3/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 8186,
+      "title": "Warhammer 40,000: Dawn of War IV",
+      "status": 1,
+      "cost": 2200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/63794935-b667-4bae-84ad-889b7674f919/",
+      "region": "pl",
+      "reward_url": null
+    },
+    {
+      "id": 2762,
+      "title": "Persona 3 Reload",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c3391e34-ce51-4417-8642-792475644e00/",
+      "region": "ro",
+      "reward_url": null
+    },
+    {
+      "id": 2790,
+      "title": "Murky Divers",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/95d7f706-1548-41cb-b6fe-1c0e65c437ca/",
+      "region": "ro",
+      "reward_url": null
+    },
+    {
+      "id": 5891,
+      "title": "ROG Saga OMNI",
+      "status": 1,
+      "cost": 1950,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/efca84a7-e991-4852-8d3a-201d729b07b0/",
+      "region": "ro",
+      "reward_url": null
+    },
+    {
+      "id": 5892,
+      "title": "Minge fotbal ROG 20th",
+      "status": 1,
+      "cost": 2900,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/6eceaa32-056b-4103-8d9e-71f93b5c24f1/",
+      "region": "ro",
+      "reward_url": null
+    },
+    {
+      "id": 5894,
+      "title": "Figurina OMNI 20 ani",
+      "status": 1,
+      "cost": 3990,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/29d7d83e-69db-4e9a-b4b1-654054090849/",
+      "region": "ro",
+      "reward_url": null
+    },
+    {
+      "id": 6003,
+      "title": "Sticla de apa ROG Elite",
+      "status": 1,
+      "cost": 1500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ccfd2cc0-51f8-4ba8-8ac0-df27bdb05092/",
+      "region": "ro",
+      "reward_url": null
+    },
+    {
+      "id": 6004,
+      "title": "Cana ROG Elite",
+      "status": 3,
+      "cost": 1500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/d1a6c638-8598-49bb-8854-79235bed4039/",
+      "region": "ro",
+      "reward_url": null
+    },
+    {
+      "id": 6030,
+      "title": "Art of Rally",
+      "status": 1,
+      "cost": 2000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/af28ca3e-9974-4bcb-9a1e-82b10472bdd9/",
+      "region": "ro",
+      "reward_url": null
+    },
+    {
+      "id": 6031,
+      "title": "Copycat",
+      "status": 1,
+      "cost": 2000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/4d6e3db9-3942-4682-98c4-9989ffa25ea4/",
+      "region": "ro",
+      "reward_url": null
+    },
+    {
+      "id": 8118,
+      "title": "Figurina ROG OMNI",
+      "status": 1,
+      "cost": 3500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/cbbdf63a-be56-4dee-8e12-de33dd876fb8/",
+      "region": "ro",
+      "reward_url": null
+    },
+    {
+      "id": 8119,
+      "title": "Figurina ROG OMNI Alb",
+      "status": 1,
+      "cost": 3500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/77976765-fab2-4963-9663-783f0e04838f/",
+      "region": "ro",
+      "reward_url": null
+    },
+    {
+      "id": 8120,
+      "title": "Tricou ROG Elite",
+      "status": 1,
+      "cost": 1500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/8e6f224f-754c-4f64-9d9f-a5950204f47d/",
+      "region": "ro",
+      "reward_url": null
+    },
+    {
+      "id": 8121,
+      "title": "ROG OMNI Plush 30cm",
+      "status": 1,
+      "cost": 3980,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/296bb197-b109-418d-99b7-d956ac44f686/",
+      "region": "ro",
+      "reward_url": null
+    },
+    {
+      "id": 8122,
+      "title": "Perna  ROG 20th Anniversary ",
+      "status": 1,
+      "cost": 1500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5b385a42-7610-48ec-90fa-c1e2c8cdd105/",
+      "region": "ro",
+      "reward_url": null
+    },
+    {
+      "id": 8184,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/521051d6-7327-4713-a77c-d145af1bd6a5/",
+      "region": "ro",
+      "reward_url": null
+    },
+    {
+      "id": 8185,
+      "title": "BloodRush: Undying Wish",
+      "status": 1,
+      "cost": 1500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ebd3f6a1-0deb-45f1-bec4-98947d43ec46/",
+      "region": "ro",
+      "reward_url": null
+    },
+    {
+      "id": 8202,
+      "title": "Bundle 1 2026",
+      "status": 1,
+      "cost": 1500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/6c2b5932-7e80-4c00-8a1b-3e1cf9c54429/",
+      "region": "ro",
+      "reward_url": null
+    },
+    {
+      "id": 8203,
+      "title": "Bundle 2 2026",
+      "status": 3,
+      "cost": 2000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5380ed1e-1506-433b-8c7e-a5759ce8a9aa/",
+      "region": "ro",
+      "reward_url": null
+    },
+    {
+      "id": 8204,
+      "title": "Bundle 3 2026",
+      "status": 1,
+      "cost": 1500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/9ed9cda0-5695-4fc5-8d32-4c910f053a96/",
+      "region": "ro",
+      "reward_url": null
+    },
+    {
+      "id": 8205,
+      "title": "Bundle 4 2026",
+      "status": 1,
+      "cost": 1500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a00310b2-f240-4df8-afee-2a8a0bdf882a/",
+      "region": "ro",
+      "reward_url": null
+    },
+    {
+      "id": 8206,
+      "title": "Bundle 5 2026",
+      "status": 1,
+      "cost": 2500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/b3f22fec-0386-4b8e-af22-8f5787481a9a/",
+      "region": "ro",
+      "reward_url": null
+    },
+    {
+      "id": 8213,
+      "title": "Rucsac ASUS TUF",
+      "status": 1,
+      "cost": 4000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/20ea58bb-609c-4a08-a2e3-de3937ced351/",
+      "region": "ro",
+      "reward_url": null
+    },
+    {
+      "id": 2555,
+      "title": "5 USD Global gift card",
+      "status": 3,
+      "cost": 200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/3f911954-70bc-4f96-a4cd-b81a5fc66aed/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 2556,
+      "title": "10 USD Global gift card",
+      "status": 3,
+      "cost": 400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/26830c3a-4802-4406-b80d-e174e143d48e/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 2686,
+      "title": "Monster Hunter Wilds",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a574a414-d1cd-430b-808b-00989ae3db06/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 2737,
+      "title": "Like a dragon 8",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/17514b03-2be2-4708-8456-db918d224fd3/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 2738,
+      "title": "Metaphor: ReFantazio",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/dff42600-3b88-498e-bf40-0ab9d9a48fe0/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 2778,
+      "title": "Persona 3 Reload",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/2d9baf85-d295-429b-9e47-1e62cbce284b/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 2801,
+      "title": "Murky Divers",
+      "status": 1,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f0e31469-b28e-4663-a872-13d46161f6b2/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 2802,
+      "title": "DOOM: The Dark Ages",
+      "status": 4,
+      "cost": 3000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/26283afd-5195-420b-8a78-cbb36c83b0a8/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 2836,
+      "title": "5 USD Global gift card - June 2025",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/606cde3f-2036-4841-b745-ad188b8a2cc4/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 2837,
+      "title": "10 USD Global gift card - June 2025",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/d617ae8d-34c5-455f-8634-ee255ca26801/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 4889,
+      "title": "5 USD Global gift card - July 2025",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f781f62a-31a9-4750-8c04-7478fd36db82/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 4890,
+      "title": "10 USD Global gift card - July 2025",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e8ff012f-5064-4185-aa8a-a6881e89bf8f/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 4891,
+      "title": "Dune: Awakening",
+      "status": 4,
+      "cost": 3000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/05d0877b-cd88-4c79-9d20-a6d1619fc223/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 4905,
+      "title": "5 USD Global gift card - August 2025",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a65adf7f-c120-45ee-ab57-99a509e0159c/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 4906,
+      "title": "10 USD Global gift card - August 2025",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/cc96e89d-86e0-4b45-9f64-50462fc65d31/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5040,
+      "title": "5 USD Global gift card - August",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/3a44a2c7-6ac5-48c4-8f38-d113a80b68d9/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5041,
+      "title": "10 USD Global gift card - August",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f44ccdec-14bc-483f-a383-21768e678a45/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5104,
+      "title": "Mystery Bundle (get 5 games randomly)",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/75c3d6c6-a4f9-49d0-9ff0-9f37eb45b8dd/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5177,
+      "title": "Balatro",
+      "status": 3,
+      "cost": 450,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/226cc617-4a4e-4bc3-881a-c120dafd2485/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5178,
+      "title": "Sniper Elite: Resistance",
+      "status": 4,
+      "cost": 1500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/cdd58917-e9d8-48d5-941b-96ef45db5ecc/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5245,
+      "title": "Monster Hunter Wilds 2025",
+      "status": 4,
+      "cost": 3000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/70c72655-38bf-4c6c-bb24-2ce057d89920/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5329,
+      "title": "5 USD Global gift card - December 2025 Vol1",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ac6c819e-c6fd-45e0-80f7-e3751402a926/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5330,
+      "title": "10 USD Global gift card - December 2025 Vol 1",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/1f7d212e-b349-4a58-9a96-38af06dc0327/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5331,
+      "title": "5 USD Global gift card - December 2025 Vol2",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/dafee8f5-2122-43ab-ac78-e5871dfa3879/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5332,
+      "title": "10 USD Global gift card - December 2025 Vol 2",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/affd3703-1830-4130-8152-5549695abd0e/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5333,
+      "title": "Monster Hunter Wilds 2025 - December 2025",
+      "status": 10,
+      "cost": 2000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/9ed83c86-ce8e-434c-b6ea-1ccbd245a8e2/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5337,
+      "title": "5 USD Global gift card - December 2025 Vol3",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a7d87ea9-7793-4856-9948-bc43f9df07f2/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5410,
+      "title": "5 USD Global gift card - February 2026",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/517a4049-a479-4fb8-ada1-abe978db707a/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5411,
+      "title": "5 USD Global gift card - Feb 2026 - Vol 2",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/18001b07-ab6d-4e9b-baad-6592075dbbe0/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5412,
+      "title": "10 USD Global gift card - Feb 2026",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/34fcc28a-2506-48d6-826a-c72773babb93/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5413,
+      "title": "10 USD Global gift card - Feb 2026 - Vol 2",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/7ee8b1e5-feeb-49c8-8a62-2b680b598db1/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5460,
+      "title": "Mystery Bundle (get 5 random games)",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/46425237-240c-4e16-aee0-53ed0c3c50ac/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5519,
+      "title": "ROG x VAMPIRE CRAWLERS",
+      "status": 1,
+      "cost": 2500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5eda0346-168a-4e0e-80f3-252f1166a66d/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5557,
+      "title": "5 USD Global gift card - May 2026",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/9808d390-2e49-4a46-b4ad-b49c845b780f/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5558,
+      "title": "10 USD Global gift card - May 2026",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/76f276e9-0bab-445c-a2ae-ac5c829c367d/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5677,
+      "title": "5 USD Global gift card - June 2026",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/842030eb-358d-48ea-8392-6bd2fc2fb0e6/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5678,
+      "title": "10 USD Global gift card - June 2026",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ee80e6dd-40c2-4553-b831-3e230f3defc7/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5702,
+      "title": "10 USD Global gift card - July 2026",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ce3e01fb-58e1-4151-9274-ae5a384a66f3/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5703,
+      "title": "5 USD Global gift card - July 2026",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a2a033e6-0039-4010-a07a-6e1ce4ad167a/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5749,
+      "title": "Starfield",
+      "status": 4,
+      "cost": 2500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/79c5c214-fcea-4723-b5b7-693e70986ebe/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5750,
+      "title": "Pumpkin Jack",
+      "status": 1,
+      "cost": 1000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ca65e464-77b5-4c17-a576-06cd1996d661/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5751,
+      "title": "KnockEm Out",
+      "status": 1,
+      "cost": 700,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/890c65ee-2fef-4d8a-bb93-3b364075ea1f/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5884,
+      "title": "Gori: Cuddly Carnage",
+      "status": 3,
+      "cost": 750,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f66aa9ee-6af3-4c2f-aa67-f8d90030f119/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5885,
+      "title": "Fallout 4",
+      "status": 4,
+      "cost": 2000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/3221eb94-36b5-4527-9425-9429b517d54f/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 5931,
+      "title": "Vampire Crawlers",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5d882c1c-8e3c-4640-91bb-3c17711e8772/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 6014,
+      "title": "Escape from Playtime",
+      "status": 3,
+      "cost": 1000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/d26b4bbe-5415-4914-a390-12dc6909d615/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 8079,
+      "title": "Indiana Jones and the Great Circle",
+      "status": 4,
+      "cost": 2300,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/801821f6-3d4b-4ca9-ab73-d95332faaa3c/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 8080,
+      "title": "Art of Rally",
+      "status": 3,
+      "cost": 800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/38a66069-8664-4434-b843-284e8c919173/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 8081,
+      "title": "Copycat",
+      "status": 3,
+      "cost": 700,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/db2ca39a-f70c-439a-8d3d-821360942268/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 8217,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 1000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/29f46d07-27c5-435f-81c6-4e9ca0e050f3/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 8218,
+      "title": "BloodRush: Undying Wish",
+      "status": 1,
+      "cost": 700,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/3bc2976c-f5cf-4bf7-af1d-81d913ae20bf/",
+      "region": "rs-en",
+      "reward_url": null
+    },
+    {
+      "id": 2656,
+      "title": "ROG BOX",
+      "status": 1,
+      "cost": 5500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/847f602d-2576-447b-9e85-28c614d9ca56/",
+      "region": "ru",
+      "reward_url": null
+    },
+    {
+      "id": 5340,
+      "title": "Uncharted Legacy of Thieves",
+      "status": 3,
+      "cost": 1500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/26a06547-ac33-4687-8e3b-ea85d0bb3740/",
+      "region": "ru",
+      "reward_url": null
+    },
+    {
+      "id": 5523,
+      "title": "(ТОЛЬКО СНГ, БЕЗ РФ) DEATH STRANDING 2: ON THE BEACH",
+      "status": 10,
+      "cost": 2500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/bec97775-0ee0-4e79-ba95-c2b6a41b9f55/",
+      "region": "ru",
+      "reward_url": null
+    },
+    {
+      "id": 5675,
+      "title": "007 First Light",
+      "status": 3,
+      "cost": 3500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/4d28c083-474d-445f-93d6-ddcf5502103e/",
+      "region": "ru",
+      "reward_url": null
+    },
+    {
+      "id": 5680,
+      "title": "Gothic 1 Remake",
+      "status": 3,
+      "cost": 1000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/3d89c710-231b-4bda-a459-1841478e2a0a/",
+      "region": "ru",
+      "reward_url": null
+    },
+    {
+      "id": 5788,
+      "title": "Starfield",
+      "status": 1,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/4be4add3-689f-4983-993e-f6acab9ec515/",
+      "region": "ru",
+      "reward_url": null
+    },
+    {
+      "id": 5789,
+      "title": "Pumpkin Jack",
+      "status": 2,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/0e9fa8fe-5aee-444a-9a0c-f4767f7f0806/",
+      "region": "ru",
+      "reward_url": null
+    },
+    {
+      "id": 5790,
+      "title": "Knock’em Out",
+      "status": 3,
+      "cost": 300,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f5f94ab0-2d54-42f4-b660-05102a5d2403/",
+      "region": "ru",
+      "reward_url": null
+    },
+    {
+      "id": 5845,
+      "title": "Fallout 4",
+      "status": 3,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/b05364f7-cc2d-424b-a239-19c38ef722e0/",
+      "region": "ru",
+      "reward_url": null
+    },
+    {
+      "id": 5846,
+      "title": "Gori: Cuddly Carnage",
+      "status": 3,
+      "cost": 650,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c1fb7ad3-ccda-463b-92b9-ca41c41df3a2/",
+      "region": "ru",
+      "reward_url": null
+    },
+    {
+      "id": 5928,
+      "title": "Vampire Crawlers",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/44a36f17-6c36-4751-af36-33d7e2aafdc9/",
+      "region": "ru",
+      "reward_url": null
+    },
+    {
+      "id": 5933,
+      "title": "The Blood of Dawnwalker",
+      "status": 3,
+      "cost": 1500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e7768512-3f1c-4b46-9d2c-25926d92b717/",
+      "region": "ru",
+      "reward_url": null
+    },
+    {
+      "id": 5952,
+      "title": "Resonance: A Plague Tale Legacy",
+      "status": 3,
+      "cost": 1500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e928e8ae-4c22-4daa-b58d-5a13d3ce1a8b/",
+      "region": "ru",
+      "reward_url": null
+    },
+    {
+      "id": 5954,
+      "title": "Omni Gold ",
+      "status": 3,
+      "cost": 3000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f1009a03-1909-4a08-a593-a0e69bfdf684/",
+      "region": "ru",
+      "reward_url": null
+    },
+    {
+      "id": 5955,
+      "title": "Omni CHANGING FACE ",
+      "status": 3,
+      "cost": 2000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5534e447-4af9-4b9b-8f35-d4250aaf3ebe/",
+      "region": "ru",
+      "reward_url": null
+    },
+    {
+      "id": 5956,
+      "title": "ROG 20th (Значок)",
+      "status": 3,
+      "cost": 1500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/259faa7c-a171-4a8b-9396-e54fa71bf4b2/",
+      "region": "ru",
+      "reward_url": null
+    },
+    {
+      "id": 5957,
+      "title": "Термокружка ROG 20th ",
+      "status": 3,
+      "cost": 3000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e8beb1ed-2067-4a6c-8fd5-29bc15b54b88/",
+      "region": "ru",
+      "reward_url": null
+    },
+    {
+      "id": 5982,
+      "title": "Onimusha: Way of the Sword ",
+      "status": 1,
+      "cost": 2400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/35a16114-2f05-4b44-9f61-f6beab589af1/",
+      "region": "ru",
+      "reward_url": null
+    },
+    {
+      "id": 5996,
+      "title": "Футбольный мяч ROG",
+      "status": 1,
+      "cost": 2500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/dce1a974-41f7-4abe-af01-df581d0d07c1/",
+      "region": "ru",
+      "reward_url": null
+    },
+    {
+      "id": 6069,
+      "title": "Indiana Jones and the Great Circle",
+      "status": 1,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5c9c20ed-f27e-4942-925f-102bffef0b3d/",
+      "region": "ru",
+      "reward_url": null
+    },
+    {
+      "id": 6070,
+      "title": "Art of Rally",
+      "status": 3,
+      "cost": 750,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/8fd39865-f67f-4ae7-add5-5059361f947d/",
+      "region": "ru",
+      "reward_url": null
+    },
+    {
+      "id": 6071,
+      "title": "Copycat",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/eb54f73c-2176-4525-a9f7-9356c4dceb6e/",
+      "region": "ru",
+      "reward_url": null
+    },
+    {
+      "id": 8133,
+      "title": "Ugly",
+      "status": 3,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5736db29-c2f4-4820-9878-492b39d667ea/",
+      "region": "ru",
+      "reward_url": null
+    },
+    {
+      "id": 8134,
+      "title": "BloodRush: Undying Wish",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/08ead459-7796-4025-adbe-9f556bc6fcf5/",
+      "region": "ru",
+      "reward_url": null
+    },
+    {
+      "id": 6032,
+      "title": "Indiana Jones and the Great Circle",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ee3d6d12-c497-434b-9a35-0dced6ee436e/",
+      "region": "sa-ar",
+      "reward_url": null
+    },
+    {
+      "id": 8144,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/88628006-1452-4bea-b91d-384dba7cab10/",
+      "region": "sa-ar",
+      "reward_url": null
+    },
+    {
+      "id": 8145,
+      "title": "BloodRush: Undying Wish",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/14ada895-4559-4efd-947c-31f95d360332/",
+      "region": "sa-ar",
+      "reward_url": null
+    },
+    {
+      "id": 4933,
+      "title": "(UAE Exclusive) Limited Edition ROG Elite Gift Box",
+      "status": 4,
+      "cost": 2750,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/0068bbc8-1339-4d90-ad88-53fef33b2fda/",
+      "region": "sa-en",
+      "reward_url": null
+    },
+    {
+      "id": 5214,
+      "title": "(UAE Exclusive) ROG Notebook ",
+      "status": 4,
+      "cost": 1600,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/711ef6fb-d95e-4f36-8855-255df26e39c1/",
+      "region": "sa-en",
+      "reward_url": null
+    },
+    {
+      "id": 5714,
+      "title": "Starfield",
+      "status": 4,
+      "cost": 2200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/03b36c26-f956-4ecb-8d32-446b2ebffda3/",
+      "region": "sa-en",
+      "reward_url": null
+    },
+    {
+      "id": 5715,
+      "title": "Pumpkin Jack ",
+      "status": 1,
+      "cost": 1000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ef8afd05-7514-4ae7-a21a-a49638e9c615/",
+      "region": "sa-en",
+      "reward_url": null
+    },
+    {
+      "id": 5716,
+      "title": "Knock'em Out",
+      "status": 1,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/fd54508b-56c2-4d68-ab4d-fe2de85fc90f/",
+      "region": "sa-en",
+      "reward_url": null
+    },
+    {
+      "id": 5831,
+      "title": "Fallout 4",
+      "status": 4,
+      "cost": 2000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a8d264e7-34a4-46e1-86e6-252aa8daf7b6/",
+      "region": "sa-en",
+      "reward_url": null
+    },
+    {
+      "id": 5832,
+      "title": "Gori: Cuddly Carnage",
+      "status": 1,
+      "cost": 800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/531aeaea-e31e-4001-8612-d08aaa445661/",
+      "region": "sa-en",
+      "reward_url": null
+    },
+    {
+      "id": 5926,
+      "title": "Vampire Crawlers",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/96638506-4c01-4ef0-b0e2-ce0ab1647263/",
+      "region": "sa-en",
+      "reward_url": null
+    },
+    {
+      "id": 6066,
+      "title": "Indiana Jones and the Great Circle",
+      "status": 4,
+      "cost": 2400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f52a95e3-b2ca-410a-b051-6c163394508f/",
+      "region": "sa-en",
+      "reward_url": null
+    },
+    {
+      "id": 6067,
+      "title": "Art of Rally",
+      "status": 1,
+      "cost": 850,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/072fa3b8-9276-4c9a-b226-c3a68b9eb8e9/",
+      "region": "sa-en",
+      "reward_url": null
+    },
+    {
+      "id": 6068,
+      "title": "Copycat",
+      "status": 1,
+      "cost": 700,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/2ad4d3a5-b14a-4bbe-9eac-26026b24cae3/",
+      "region": "sa-en",
+      "reward_url": null
+    },
+    {
+      "id": 8158,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 1000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/af8df8e4-7502-4d2c-95b0-fddb04fbf6ae/",
+      "region": "sa-en",
+      "reward_url": null
+    },
+    {
+      "id": 8159,
+      "title": "BloodRush: Undying Wish",
+      "status": 1,
+      "cost": 700,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/24fa34ca-e613-4603-8764-597d8583f478/",
+      "region": "sa-en",
+      "reward_url": null
+    },
+    {
+      "id": 239,
+      "title": "Ghostrunner",
+      "status": 3,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/api/gain/c11f5905-4f72-45ef-89ef-378b3737533f/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 252,
+      "title": "Honey, I Joined a Cult",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/api/gain/c46b563c-4cfe-4612-9339-4d0dc6c6eb7d/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 456,
+      "title": "5 USD GoGift global gift card",
+      "status": 3,
+      "cost": 200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/api/gain/b99e81f4-9e22-4275-a2b2-520c053b4c5e/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 457,
+      "title": "10 USD GoGift global gift card",
+      "status": 3,
+      "cost": 400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/api/gain/28afc37a-f765-445f-b9e2-91d785c8df77/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 466,
+      "title": "Hogwarts Legacy",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/api/gain/6028baff-ce58-4981-9be7-5d1f544a51ca/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 476,
+      "title": "Core Keeper",
+      "status": 3,
+      "cost": 400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/api/gain/05066f0f-1123-4d5c-87cb-f1b7b8b7fb0f/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 500,
+      "title": "5 USD GoGift global gift card",
+      "status": 3,
+      "cost": 200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/api/gain/16e2922a-f870-4194-869d-c5be40a18e83/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 501,
+      "title": "10 USD GoGift global gift card ",
+      "status": 3,
+      "cost": 400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/api/gain/d9f3f3b6-1863-494d-8de7-4034cb3877a0/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 764,
+      "title": "Play on the go game bundle",
+      "status": 3,
+      "cost": 400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/86aa97a3-d339-40f4-aae7-65e45221f032/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 827,
+      "title": "Sonic Superstars SG",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/fd7c8477-59d1-4173-9753-f57dc8dcb980/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 828,
+      "title": "Like a Dragon Gaiden SG",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f7bf2080-9508-4e8a-aa6c-a729913627e5/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 1034,
+      "title": "High on life",
+      "status": 9,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c79bee6a-ebe4-4e56-bd67-3db07b4a30f1/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 1035,
+      "title": "5 USD Global gift card",
+      "status": 3,
+      "cost": 200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e573de6c-fddd-404c-8fdc-7f8b91c39d3f/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 1036,
+      "title": "10 USD Global gift card_SG",
+      "status": 3,
+      "cost": 400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/da8a0b24-5274-4f68-b646-317e72a911f7/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 1071,
+      "title": "Enshrouded",
+      "status": 9,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ed00cc95-9922-40b0-a941-56224c6253cc/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 1091,
+      "title": "Eiyuden Chronicle: Hundred Heroes",
+      "status": 4,
+      "cost": 1500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c523bef6-5eb5-4cde-bc94-6f073f04a45e/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 1187,
+      "title": "Persona 5 Tactica",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/fab15475-de4a-4915-b5ad-69a90979f966/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 1217,
+      "title": "Dragon's Dogma 2 SG",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/8f0847fd-5087-417c-acd8-caad7fab624c/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 1254,
+      "title": "Deathloop",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f04a154c-a7fa-4602-8cf9-86432d34cce4/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 1268,
+      "title": "Ghostwire: Tokyo ",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/18b8eccd-9361-4771-bbe0-8f4f6258fd74/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 1290,
+      "title": "Street fighter 6",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/fa400a4d-bfac-4775-962e-dcb4e063190a/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 1342,
+      "title": "Monster Hunter Rise",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/dad6d660-9feb-4c77-9b79-c4e40e656a08/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 2567,
+      "title": "10 USD Global gift card_SG",
+      "status": 3,
+      "cost": 400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f26a34f5-497c-45ed-af05-fbeecbbf6f2d/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 2838,
+      "title": "Monster Hunter Wilds_SG",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5ff21f94-1485-4cd6-aba8-60b33b277877/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 4880,
+      "title": "5 USD Global gift card",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/d7f1f757-931a-4c6d-b161-510f9135c4da/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 4881,
+      "title": "10 USD Global gift card_SG 1200 points",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/36d3becb-26cb-4fb1-98c5-ed093852de9b/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 5082,
+      "title": "Mystery Bundle (get 5 games randomly)",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e280f499-5737-4d9c-b172-3971d032229b/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 5795,
+      "title": "Pumpkin Jack",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/6e8511dd-6196-4c97-95f5-62b1b0470904/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 5817,
+      "title": "Gori: Cuddly Carnage",
+      "status": 1,
+      "cost": 650,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/2945d353-6653-46ce-b954-4938297afca7/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 8088,
+      "title": "Indiana Jones and the Great Circle",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e432fc7d-ff98-4eaf-9c08-e1fc1a7a7c9d/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 8089,
+      "title": "Art of Rally",
+      "status": 1,
+      "cost": 750,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/2ba9ea67-3a5a-435a-98de-4d2e37caa655/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 8090,
+      "title": "Copycat",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e2607d1e-8746-4bb5-97f7-7092d56c325b/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 8193,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/92f3ce76-2eaa-401e-b393-928fae489808/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 8194,
+      "title": "BloodRush: Undying Wish",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c8045d6b-7eaa-4ae3-97e3-3e1a0b9291cf/",
+      "region": "sg",
+      "reward_url": null
+    },
+    {
+      "id": 1506,
+      "title": "ROG príručný kufor",
+      "status": 1,
+      "cost": 5000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/58e7f5bf-cd69-4da4-af19-5c6672f39c4b/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 2570,
+      "title": "ROG čistiaca súprava",
+      "status": 3,
+      "cost": 600,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/aa82f830-a0dc-4f04-932e-d244525a809d/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 2640,
+      "title": "Podpísaná ROG kartička od Sterakdaryho",
+      "status": 1,
+      "cost": 500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c93e8187-531b-4fa7-a178-6a4cbc1e9c9a/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 2717,
+      "title": "Like a dragon 8",
+      "status": 1,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/0196618f-735e-470f-83f3-6b5a433d914a/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 2718,
+      "title": "Metaphor: ReFantazio",
+      "status": 1,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/61b19c5a-c83c-449f-b98a-838951f93dc0/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 2768,
+      "title": "Persona 3 Reload",
+      "status": 1,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/bdabcfd3-58cd-48eb-b7bf-8b74c0850dd4/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 2822,
+      "title": "10 USD Global Gift Card",
+      "status": 1,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/75b5e4ad-1f0c-4984-a92e-078e7e4cc139/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 5159,
+      "title": "Sniper Elite: Resistance",
+      "status": 4,
+      "cost": 1500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/aa8b0b7f-438e-4a40-a863-bcf6dd5e2ab3/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 5252,
+      "title": "ROG lanyard",
+      "status": 1,
+      "cost": 650,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/de0eb3ce-5ee1-4c57-9747-8102a33ac346/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 5253,
+      "title": "ROG shopping bag",
+      "status": 1,
+      "cost": 1500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e60c89c9-dcc3-436f-8cd3-b012aee5c5c2/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 5254,
+      "title": "ROG notebook",
+      "status": 1,
+      "cost": 1500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/1adb5599-17c8-46f6-a723-2f78b81110ef/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 5294,
+      "title": "10 USD Global darcekova karta ",
+      "status": 1,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/04128210-7dbb-4cc4-9840-98517c263478/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 5376,
+      "title": "10 USD Globalna GoGift darcekova karta ",
+      "status": 1,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/de6ec0ac-90c3-4a92-80e1-f8c7695aeed7/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 5377,
+      "title": "10 USD Globalna GoGift darcekova karta ",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a0a6e4d5-504f-4656-8fcd-0cdca2c94b6d/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 5446,
+      "title": "Mystery Bundle – 5 náhodne vybraných hier",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/47ed1873-4d02-4119-aac5-9a9c5c273417/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 5522,
+      "title": "Herný kód Pragmata",
+      "status": 1,
+      "cost": 3500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/8b882045-f3bc-412a-892c-b0dec816647f/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 5547,
+      "title": "10 USD Global darčeková karta ",
+      "status": 1,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/7b60f23f-8ca6-4c49-8386-5eda613cfc2b/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 5609,
+      "title": "10 USD Global darčeková karta ",
+      "status": 1,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/b5f494b4-24a5-437a-ae27-423b2563c589/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 5610,
+      "title": "10 USD Global darčeková karta",
+      "status": 1,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/8e0af59a-03a0-413a-b480-a79b7224416a/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 5611,
+      "title": "10 USD Global darčeková karta ",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5b0d1e49-224a-49ba-afa0-677402c29a16/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 5762,
+      "title": "Starfield",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5fb88f7c-da39-427b-8c8c-c9f83315830c/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 5763,
+      "title": "Pumpkin Jack",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/7086b03e-2525-4e59-8b47-73a1647fa1d1/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 5764,
+      "title": "Knock´em Out",
+      "status": 3,
+      "cost": 300,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/138f59b0-9f47-40d3-8c55-25f28c1b6c10/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 5841,
+      "title": "Fallout 4",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/9de54d5f-436a-4807-a4f4-9d4e024657ef/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 5842,
+      "title": "Gori: Cuddly Carnage",
+      "status": 1,
+      "cost": 650,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5663fcdc-2243-401f-9014-73f03e7c3c20/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 5871,
+      "title": "ROG 20. výročie Tumblr",
+      "status": 1,
+      "cost": 2000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/d3c29759-5dad-489a-9855-a4db2000c348/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 5873,
+      "title": "ROG 20. výročie tričko",
+      "status": 1,
+      "cost": 1700,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/60044abf-18e5-40f3-93aa-2d574af0388d/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 5877,
+      "title": "ROG 20. výročie lopta",
+      "status": 1,
+      "cost": 3700,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/22cc8d73-db51-48f8-bccc-0c10da673751/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 5879,
+      "title": "ROG 20. výročie balóniky",
+      "status": 1,
+      "cost": 400,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/90e54731-d847-4391-8a33-4fff4b4e3bab/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 5881,
+      "title": "ROG 20. výročie darčekový box",
+      "status": 1,
+      "cost": 5000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a730424c-aa92-43c3-aed9-94f9aca357fd/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 5883,
+      "title": "ROG 20. výročie samolepky",
+      "status": 1,
+      "cost": 500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/21b408ff-a81f-4d65-9fc9-2d4c906553fc/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 5922,
+      "title": "Vampire Crawlers",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e2265ad5-614a-4d48-a4a4-da4e02fd551c/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 5979,
+      "title": "Onimusha: Way of the Sword",
+      "status": 1,
+      "cost": 2400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/d8fd213d-b75f-46c5-a615-ae76124654ec/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 8098,
+      "title": "Indiana Jones and the Great Circle",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/02fee402-cb6d-45c6-8146-3205548c1377/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 8099,
+      "title": "Art of Rally",
+      "status": 1,
+      "cost": 750,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ce4d1f31-89b6-478b-8fc2-d3eb34afddac/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 8100,
+      "title": "Copycat",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/710a53e0-2d6f-43d2-b0ff-b9732fd44a94/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 8177,
+      "title": "BloodRush: Undying Wish",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/97694a70-fc17-4fda-b86c-950c54fc9e4a/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 8178,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/20851297-aaec-4c4f-a7eb-5f49a2b194f9/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 8180,
+      "title": "Exkluzivná mikina ROG k. 20 výročiu",
+      "status": 1,
+      "cost": 3500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/0c6f0c3c-424b-4a0e-b9bd-d0340b36d0f2/",
+      "region": "sk",
+      "reward_url": null
+    },
+    {
+      "id": 1415,
+      "title": "ROG Ally yastık",
+      "status": 3,
+      "cost": 2500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/2f0fce24-050d-4a6a-ac35-e1142ccd6f1e/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 2687,
+      "title": "Monster Hunter Wilds",
+      "status": 4,
+      "cost": 4000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/76aede4a-84d8-480e-8df5-e26b7c191eb7/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 2739,
+      "title": "Like a Dragon 8",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f197b180-f757-49bf-98c0-7d1fd0c5b939/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 2740,
+      "title": "Metaphor: ReFantazio",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/dc4baf92-cadb-4e3c-ac35-a5ff0d1b9c52/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 2764,
+      "title": "Persona 3 Reload",
+      "status": 3,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/90707d6f-e1b9-44b7-905c-cffd6b81eae0/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 2850,
+      "title": "Dune: Awakening",
+      "status": 3,
+      "cost": 2000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c6d881cb-0b91-40b7-9d12-ebfdaaaba82c/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 2853,
+      "title": "Murky Divers",
+      "status": 1,
+      "cost": 2000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f979fe23-9c38-4f93-ac08-f1e16de3d5bb/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 4886,
+      "title": "30 Dolarlık Oyun Kodu",
+      "status": 3,
+      "cost": 6000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/8eab9256-20fa-49bd-86c1-aca65c401984/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 4903,
+      "title": "10 Dolar Global hediye kartı",
+      "status": 3,
+      "cost": 2000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/38e80576-3cac-4941-9c0d-15affed557a8/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 4904,
+      "title": "5 Dolar Global hediye kartı",
+      "status": 3,
+      "cost": 1000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/7505f012-5758-4496-8354-765b27dcd452/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5021,
+      "title": "ROG T-Shirt-Beyaz",
+      "status": 1,
+      "cost": 4000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/46172943-7915-4cad-9cce-222bde0ba553/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5022,
+      "title": "ROG T-Shirt-Beyaz-2",
+      "status": 1,
+      "cost": 4000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/6c64843a-3348-41c2-81ec-e0d77fc1417b/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5023,
+      "title": "ROG Black tshirt",
+      "status": 1,
+      "cost": 4000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c8bf2aad-95ca-4587-b653-f4d9e5046b40/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5024,
+      "title": "ROG Black tshirt-2",
+      "status": 1,
+      "cost": 4000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/989cc6f2-3a85-4ae4-8f42-eb2a7dfca2b8/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5025,
+      "title": "ROG - Sweatshirt Black",
+      "status": 1,
+      "cost": 5000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/02fe81ed-e731-42ef-83db-1f8db596136b/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5026,
+      "title": "ROG - Sweatshirt Black-02",
+      "status": 1,
+      "cost": 5000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a0703265-1aaf-46df-8812-f3864dd958a5/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5027,
+      "title": "ROG Şapka",
+      "status": 1,
+      "cost": 3000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ca348309-d186-4722-873f-8d3047bb157b/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5030,
+      "title": "TeamROG Hediye Kutusu-01",
+      "status": 1,
+      "cost": 15000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/caae1644-d1ae-4833-827b-4da118c2da41/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5075,
+      "title": "Mystery Bundle (rastgele 5 oyun kazan)",
+      "status": 1,
+      "cost": 1000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/7129a664-ac71-4cb4-9df7-a614df93253e/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5246,
+      "title": "ROG Pouch",
+      "status": 3,
+      "cost": 1000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/d6070bdf-c3f6-4901-aca7-f010ef780a27/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5247,
+      "title": "ROG Defter",
+      "status": 3,
+      "cost": 1500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f2c76e0c-b213-4278-b6fd-35ba6570fe92/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5248,
+      "title": "ROG Poker(İskambil Kağıdı)",
+      "status": 3,
+      "cost": 1000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/6c8c3000-2273-402c-8758-bcb89be32742/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5249,
+      "title": "ROG Alışveriş Çantası",
+      "status": 1,
+      "cost": 1500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/78256dcb-e2b6-4804-9556-429533e75cd7/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5250,
+      "title": "ROG Black T-Shirt-new",
+      "status": 1,
+      "cost": 2000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ca18e1cc-3f58-4631-b8f9-8d7b1504c8f5/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5796,
+      "title": "Starfield",
+      "status": 3,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/bcdbc0e1-1f0b-4d28-9491-eafe27920125/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5797,
+      "title": "Pumpkin Jack",
+      "status": 1,
+      "cost": 1000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a3bd3182-1a14-4b95-9307-c2205677dd6b/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5798,
+      "title": "Knock'em Out",
+      "status": 10,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/101ee0f0-26bc-40c5-8c56-e88100c58d89/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5828,
+      "title": "Fallout 4 ",
+      "status": 1,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e4a1fe51-8344-4bd3-a78c-0afd5797064e/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5829,
+      "title": "Gori Cuddly Carnage",
+      "status": 1,
+      "cost": 650,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/66515675-76c5-4337-a202-9cde0c8bb5a3/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5857,
+      "title": "ROG 20. Yıl Futbol Topu",
+      "status": 3,
+      "cost": 2500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a59ce70e-dcc2-4eba-bb90-a53d6bba64cd/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5863,
+      "title": "20. Yıl t-shirt",
+      "status": 1,
+      "cost": 5000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f15cc174-6a1b-4436-bd97-3f1e551d99df/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5864,
+      "title": "20. Yıl Hediye kutusu",
+      "status": 1,
+      "cost": 16000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/92da82ff-6ce6-4740-aec0-dcccaa09df1e/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5865,
+      "title": "ROG 2O. Yıl Termos",
+      "status": 3,
+      "cost": 6500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f100226c-d983-4e59-8ad2-998ba75af31b/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5866,
+      "title": "ROG SAGA OMNI HANG PAL-30cm",
+      "status": 1,
+      "cost": 8000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c47111f7-af3a-4b19-b46d-48a2d09905c6/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5867,
+      "title": "ROG SAGA OMNI HANG PAL- 100cm",
+      "status": 1,
+      "cost": 21000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/0a382c8a-9bd6-4483-b17b-ee5114d501aa/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5868,
+      "title": "ROG SAGA OMNI ACTION FIGURE",
+      "status": 1,
+      "cost": 7000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/70848b9f-a2c6-4534-a1fd-85205b9b127a/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5869,
+      "title": "ROG OMNI MINI 6'lı figür",
+      "status": 1,
+      "cost": 15000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/7df746fd-09ef-4661-bea2-5753ef9df055/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5886,
+      "title": "ROG 20.Yil Mousepad",
+      "status": 3,
+      "cost": 1500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ec362cd2-36fa-441a-bb40-1cd44fcd163e/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5887,
+      "title": "ROG Elite Termos",
+      "status": 3,
+      "cost": 2000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f8ac6b5e-a90c-4001-94a4-5238a9ea8dae/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5935,
+      "title": "Vampire Crawlers",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/3edd3424-4f49-48c9-95b3-c270c06bb823/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 8150,
+      "title": "Escape from Playtime",
+      "status": 10,
+      "cost": 1000,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/b47934be-8e3c-45d9-b12a-d07e6cec8ac4/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 8151,
+      "title": "Indiana Jones and the Great Circle",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/9cd7a7f2-78a5-4369-9738-81c0a75eed63/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 8152,
+      "title": "Art of Rally",
+      "status": 1,
+      "cost": 750,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/0fcae3a2-e541-4ffc-b279-2fc37c3c828c/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 8153,
+      "title": "Copycat",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/8143dc9d-dfd6-42e9-a6df-f33c83f020bf/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 8164,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/90900a17-7793-4882-b49f-d89e1802245d/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 8183,
+      "title": "BloodRush: Undying Wish",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/b22df426-94c9-463d-93c0-a1b3c53e8358/",
+      "region": "tr",
+      "reward_url": null
+    },
+    {
+      "id": 5646,
+      "title": "Панама ROG",
+      "status": 1,
+      "cost": 1000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/4a2e67cc-a500-4788-b253-17392c8a5f3f/",
+      "region": "ua-ua",
+      "reward_url": null
+    },
+    {
+      "id": 5690,
+      "title": "Вітрівка ROG",
+      "status": 1,
+      "cost": 2500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5fb62b84-4735-47d8-b8e9-00e045764561/",
+      "region": "ua-ua",
+      "reward_url": null
+    },
+    {
+      "id": 5721,
+      "title": "Pumpkin Jack",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/31d63154-86c2-4fe5-9a60-f8f172790ed5/",
+      "region": "ua-ua",
+      "reward_url": null
+    },
+    {
+      "id": 5812,
+      "title": "Fallout 4",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/d3ce3c21-1622-48c5-ab00-7f0964fb6426/",
+      "region": "ua-ua",
+      "reward_url": null
+    },
+    {
+      "id": 5901,
+      "title": "Вітрівка ROG (світловідбивний елемент)",
+      "status": 1,
+      "cost": 2700,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f201376f-70d8-4558-aa13-3ab6ec16bfcb/",
+      "region": "ua-ua",
+      "reward_url": null
+    },
+    {
+      "id": 6013,
+      "title": "Escape from Playtime",
+      "status": 1,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c0176608-0ece-47cd-a3db-747c5b5ee008/",
+      "region": "ua-ua",
+      "reward_url": null
+    },
+    {
+      "id": 8094,
+      "title": "Стікер пак ROG ",
+      "status": 1,
+      "cost": 400,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a8bdcc26-8dc4-4a98-a645-b0b026facb82/",
+      "region": "ua-ua",
+      "reward_url": null
+    },
+    {
+      "id": 8117,
+      "title": "Худі на застібці ROG",
+      "status": 1,
+      "cost": 1500,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/fa9cc29f-058b-4e24-b70b-d44cdae35863/",
+      "region": "ua-ua",
+      "reward_url": null
+    },
+    {
+      "id": 8182,
+      "title": "Парасолька ROG",
+      "status": 1,
+      "cost": 1800,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/7c355b90-572a-430d-a70f-068a56b1bc23/",
+      "region": "ua-ua",
+      "reward_url": null
+    },
+    {
+      "id": 8207,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/1f513189-e4ca-427e-b5d8-21869ca167a9/",
+      "region": "ua-ua",
+      "reward_url": null
+    },
+    {
+      "id": 5745,
+      "title": "Pumpkin Jack",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/162602c1-18ac-4484-9492-0a69a5bc2203/",
+      "region": "uk",
+      "reward_url": null
+    },
+    {
+      "id": 5847,
+      "title": "Fallout 4",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/27f6c3a0-d47a-4ace-a96a-6a9478b4f7d1/",
+      "region": "uk",
+      "reward_url": null
+    },
+    {
+      "id": 5848,
+      "title": "Gori: Cuddly Carnage",
+      "status": 1,
+      "cost": 650,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/3d4eff99-ab45-4d56-833e-9556243c53d2/",
+      "region": "uk",
+      "reward_url": null
+    },
+    {
+      "id": 8082,
+      "title": "Indiana Jones and the Great Circle",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c1eed8ac-e98c-434d-93e3-4b820e91d455/",
+      "region": "uk",
+      "reward_url": null
+    },
+    {
+      "id": 8083,
+      "title": "Art of Rally",
+      "status": 1,
+      "cost": 750,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f1e8f804-22a9-4133-9190-e05fb7c9b6c7/",
+      "region": "uk",
+      "reward_url": null
+    },
+    {
+      "id": 8084,
+      "title": "Copycat",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/b1cbc3f0-8898-419f-8fd3-9f9efcd8ac1e/",
+      "region": "uk",
+      "reward_url": null
+    },
+    {
+      "id": 8146,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/eaf165f4-1cdb-44d3-bc51-fc9f6624e7a0/",
+      "region": "uk",
+      "reward_url": null
+    },
+    {
+      "id": 8147,
+      "title": "BloodRush: Undying Wish",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/35baf092-ff45-426f-a268-af5378e88f3c/",
+      "region": "uk",
+      "reward_url": null
+    },
+    {
+      "id": 2582,
+      "title": "5 USD GoGift gift card",
+      "status": 3,
+      "cost": 200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5d5a168b-294b-49d7-8a40-a2eb375913b5/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 2583,
+      "title": "10 USD Global gift card",
+      "status": 3,
+      "cost": 200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/fc18daf3-73c7-47fd-8df6-0a7cd6d4f10d/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 2693,
+      "title": "Monster Hunter Wilds",
+      "status": 3,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/b7005085-ce70-4c6a-b949-63c43151f7dc/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 2824,
+      "title": "5 USD Global gift card",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a2b6e8d3-3514-4a1f-909e-3f198fe2f94a/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 2825,
+      "title": "10 USD Global Gift Card",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a369ac9f-c597-49f7-901b-27dd0c574ae2/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 4887,
+      "title": "5 $USD Global gift card",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/bdb14966-d3db-476e-aff0-9547de70faf4/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 4888,
+      "title": "10 $USD Global gift card",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/44ddb621-689a-41ee-8441-e40b909d8fbe/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 4916,
+      "title": "5 USD Global Gift card",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/2145658d-1d08-4c9b-b8f8-fe115c88352b/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 4918,
+      "title": "10 USD Global Gift card",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/47b7e140-b27c-447c-a9aa-ed232f79cc8f/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 4991,
+      "title": "5 USD$ Global gift card",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/06e27c0d-bba4-4ac0-8270-2cf7cdee34d3/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 4992,
+      "title": "10 USD$ Global gift card",
+      "status": 3,
+      "cost": 0,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/41dc2f10-4fa4-4b82-a5fa-476381ac1031/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 5049,
+      "title": "5 USD Global gft card",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e0866294-0e7c-4b93-95e9-469ec1eecc69/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 5050,
+      "title": "10 USD Global gft card",
+      "status": 3,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/15c8c1ff-3531-4ab0-b3e2-f23d50b3f38c/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 5093,
+      "title": "Mystery Bundle (get 5 games randomly)",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/2b475665-3981-44af-9f0d-572f49da0dcf/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 5143,
+      "title": "Balatro",
+      "status": 3,
+      "cost": 450,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/968feac9-ffd1-4efa-ac96-dd62ab2b3167/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 5144,
+      "title": "Sniper Elite: Resistance",
+      "status": 1,
+      "cost": 1500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/95da41e8-9181-46d7-ab7e-4e02cf8fba8f/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 5380,
+      "title": "5 USD Global $Gift card",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/18f6ffd0-65fe-489b-ab09-2b4a56d1d3d3/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 5381,
+      "title": "5 USD Global $gift card",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/a41d7ac1-6e42-4c6b-a0d0-812f70d5b41f/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 5382,
+      "title": "10 USD Global $gift card",
+      "status": 1,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/fed52f39-211c-4a86-a6f2-aaf94b2cd515/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 5383,
+      "title": "10 USD $Global gift card",
+      "status": 1,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/33378095-9524-41f4-9cf2-14947c4c63ba/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 5455,
+      "title": "Mystery Bundle (get 5 random games)",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/6efda7cc-51bd-44e2-845d-b377fa65d45c/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 5551,
+      "title": "5$ USD Global gift card",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/718b3d4f-df56-47a5-8d7d-9d3f182fd5ee/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 5552,
+      "title": "10$ USD Global gift card",
+      "status": 1,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e7c2aadf-2cc3-4682-916f-4b1212aa09b6/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 5669,
+      "title": "5 USD Global giftcard",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/100362b8-b36c-42a3-aa44-fe890bf86acf/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 5670,
+      "title": "5 USD Gl0bal giftcard",
+      "status": 3,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/436cbbd0-0fef-48c2-805a-d45fd81e9860/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 5671,
+      "title": "5 USD Gl0bal gift card",
+      "status": 3,
+      "cost": 0,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e78fa75a-d248-472a-a546-57747fec4d37/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 5672,
+      "title": "10 USD Gl0bal gift card",
+      "status": 1,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/36882dbf-140a-47aa-a634-1a10993df47d/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 5673,
+      "title": "10 USD Global giftcard",
+      "status": 1,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/7f6de0d3-951e-4cc9-935a-5d3e3932277a/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 5674,
+      "title": "10 USD Gl0bal giftcard",
+      "status": 1,
+      "cost": 1200,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/30945493-23e6-4796-a1a3-2d3568ba5624/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 5734,
+      "title": "Starfield",
+      "status": 1,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/e7f403ab-2997-4397-b4a7-8443359d9d4f/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 5735,
+      "title": "Pumpkin Jack",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/1742338c-5843-4b0c-8f26-bcf066818177/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 5736,
+      "title": "Knock-em Out",
+      "status": 3,
+      "cost": 300,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/78421a56-8f3e-4280-bcb2-9383ec237cd5/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 5824,
+      "title": "Fallout 4",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/218eaaed-8832-4401-b784-23820acca5ea/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 5825,
+      "title": "Gori: Cuddly Carnage",
+      "status": 4,
+      "cost": 650,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/dd0e277b-a4db-462b-9b21-7875094bcd09/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 5929,
+      "title": "Vampire Crawlers",
+      "status": 3,
+      "cost": 500,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/f7f641f7-a3c7-4df4-95ba-dae3dc4cde28/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 8075,
+      "title": "Indiana Jones and the Great Circle",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/87f42e3c-44fb-47cc-997a-21bb94c422a6/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 8076,
+      "title": "Art of Rally",
+      "status": 4,
+      "cost": 750,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c20a9c59-773b-40ca-9867-6fa3328045d2/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 8077,
+      "title": "Copycat",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/7b2acbe4-58e2-4ada-ae7e-43a9a563b459/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 8170,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ef1a060c-002a-4b59-a7c8-e87aaa281e11/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 8171,
+      "title": "BloodRush: Undying Wish",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/98855759-34fd-44a5-828c-9ceec7e9e839/",
+      "region": "wa",
+      "reward_url": null
+    },
+    {
+      "id": 5190,
+      "title": "ROG Coin Pouch",
+      "status": 1,
+      "cost": 650,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/3c8afbcf-3f5f-426f-99b7-c797069be200/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5193,
+      "title": "ROG Lanyard",
+      "status": 1,
+      "cost": 650,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ae167677-2ab9-403d-ae95-500cf2c06a72/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5313,
+      "title": "ROG Mini Collectable Headset",
+      "status": 1,
+      "cost": 400,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/5725fe94-de62-43da-9aad-e7f3b7f74515/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5314,
+      "title": "ROG Mini Collectable Gaming Monitor",
+      "status": 1,
+      "cost": 400,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ee41ea6e-c409-4750-86bf-1d6baeb71924/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5315,
+      "title": "ROG Mini Collectable Mouse",
+      "status": 1,
+      "cost": 400,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/c547beba-6662-4cae-a854-6472a0ba32c1/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5316,
+      "title": "ROG Mini Collectable Ally X",
+      "status": 1,
+      "cost": 400,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/361730a0-4fd1-4ab8-b87f-a98c6a4101d2/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5506,
+      "title": "20th Anniversary Mug ",
+      "status": 1,
+      "cost": 1200,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/b8378837-b204-44cd-9d15-10c1907c9d45/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5775,
+      "title": "Pumpkin Jack",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/4d0dd742-8baf-4099-8443-dd1136b45d26/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5810,
+      "title": "Fallout 4",
+      "status": 4,
+      "cost": 1800,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/18d04887-3db5-45b1-ab7f-92af36237e2d/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5811,
+      "title": "Gori: Cuddly Carnage",
+      "status": 1,
+      "cost": 650,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/75c0a6ce-208f-4de3-af2a-ceec701a424b/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5819,
+      "title": "ROG Headset Stand",
+      "status": 1,
+      "cost": 1600,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/56a39c81-1101-4437-874c-16d07ab51d79/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5849,
+      "title": "ROG 20th Anniversary Pillow",
+      "status": 1,
+      "cost": 2100,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/b1bf37d0-781a-4600-83ac-946e58f0d652/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5970,
+      "title": "20th Anniversary Pin Set",
+      "status": 4,
+      "cost": 450,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/624565f0-8fdc-433f-9155-613ba7b0b8c1/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5971,
+      "title": "20th Anniversary Insulated Tumbler",
+      "status": 4,
+      "cost": 1600,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/bf241e21-7c36-4248-99f6-1da68a230529/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5972,
+      "title": "OMNI Hangpal",
+      "status": 4,
+      "cost": 1400,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/adc709d8-731a-436e-b0d9-ba5b989e1b8c/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5973,
+      "title": "20th Anniversary SAGA OMNI",
+      "status": 4,
+      "cost": 2000,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ae5bb5b7-a17b-47ec-a9e4-cdfe0038916d/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5975,
+      "title": "20th Anniversary Sticker Pack",
+      "status": 1,
+      "cost": 350,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/2a7c1a3c-243d-4011-abd4-72a2ca0b0bce/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5976,
+      "title": "Onimusha: Way of the Sword Game Codes",
+      "status": 4,
+      "cost": 2400,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/7ef47fd8-916f-4437-9f02-0ad52bc8e277/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 5977,
+      "title": "Limited Edition ROG 3D Lamp",
+      "status": 1,
+      "cost": 650,
+      "type": 3,
+      "image": "https://dlcdnwebimgs.asus.com/gain/3933def2-eb1a-49b3-886b-72b39f1d5182/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 6038,
+      "title": "Indiana Jones and the Great Circle",
+      "status": 4,
+      "cost": 2100,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/6b370beb-df6e-44e8-9573-673a94066994/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 6039,
+      "title": "Art of Rally",
+      "status": 1,
+      "cost": 750,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ffb3b440-64da-46ae-81e8-b175a480cd24/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 6040,
+      "title": "Copycat",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/4a511d7d-432c-4dbd-80f8-600668d06a00/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 8148,
+      "title": "Ugly",
+      "status": 1,
+      "cost": 900,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/ca38002d-42ee-429b-b73d-f01eb608174e/",
+      "region": "za",
+      "reward_url": null
+    },
+    {
+      "id": 8149,
+      "title": "BloodRush: Undying Wish",
+      "status": 1,
+      "cost": 600,
+      "type": 2,
+      "image": "https://dlcdnwebimgs.asus.com/gain/4c5652c9-a70e-4125-93ba-ddecb87220ff/",
+      "region": "za",
+      "reward_url": null
+    }
+  ]
 }
