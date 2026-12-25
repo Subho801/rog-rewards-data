@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T11:27:48.665855+00:00",
-  "count": 768,
+  "updated": "2026-12-25T17:14:51.311018+00:00",
+  "count": 758,
   "items": [
     {
       "id": 2676,
@@ -6600,106 +6600,6 @@
       "type": 2,
       "image": "https://dlcdnwebimgs.asus.com/gain/b22df426-94c9-463d-93c0-a1b3c53e8358/",
       "region": "tr",
-      "reward_url": null
-    },
-    {
-      "id": 5646,
-      "title": "Панама ROG",
-      "status": 1,
-      "cost": 1000,
-      "type": 3,
-      "image": "https://dlcdnwebimgs.asus.com/gain/4a2e67cc-a500-4788-b253-17392c8a5f3f/",
-      "region": "ua-ua",
-      "reward_url": null
-    },
-    {
-      "id": 5690,
-      "title": "Вітрівка ROG",
-      "status": 1,
-      "cost": 2500,
-      "type": 3,
-      "image": "https://dlcdnwebimgs.asus.com/gain/5fb62b84-4735-47d8-b8e9-00e045764561/",
-      "region": "ua-ua",
-      "reward_url": null
-    },
-    {
-      "id": 5721,
-      "title": "Pumpkin Jack",
-      "status": 1,
-      "cost": 900,
-      "type": 2,
-      "image": "https://dlcdnwebimgs.asus.com/gain/31d63154-86c2-4fe5-9a60-f8f172790ed5/",
-      "region": "ua-ua",
-      "reward_url": null
-    },
-    {
-      "id": 5812,
-      "title": "Fallout 4",
-      "status": 4,
-      "cost": 1800,
-      "type": 2,
-      "image": "https://dlcdnwebimgs.asus.com/gain/d3ce3c21-1622-48c5-ab00-7f0964fb6426/",
-      "region": "ua-ua",
-      "reward_url": null
-    },
-    {
-      "id": 5901,
-      "title": "Вітрівка ROG (світловідбивний елемент)",
-      "status": 1,
-      "cost": 2700,
-      "type": 3,
-      "image": "https://dlcdnwebimgs.asus.com/gain/f201376f-70d8-4558-aa13-3ab6ec16bfcb/",
-      "region": "ua-ua",
-      "reward_url": null
-    },
-    {
-      "id": 6013,
-      "title": "Escape from Playtime",
-      "status": 1,
-      "cost": 2100,
-      "type": 2,
-      "image": "https://dlcdnwebimgs.asus.com/gain/c0176608-0ece-47cd-a3db-747c5b5ee008/",
-      "region": "ua-ua",
-      "reward_url": null
-    },
-    {
-      "id": 8094,
-      "title": "Стікер пак ROG ",
-      "status": 1,
-      "cost": 400,
-      "type": 3,
-      "image": "https://dlcdnwebimgs.asus.com/gain/a8bdcc26-8dc4-4a98-a645-b0b026facb82/",
-      "region": "ua-ua",
-      "reward_url": null
-    },
-    {
-      "id": 8117,
-      "title": "Худі на застібці ROG",
-      "status": 1,
-      "cost": 1500,
-      "type": 3,
-      "image": "https://dlcdnwebimgs.asus.com/gain/fa9cc29f-058b-4e24-b70b-d44cdae35863/",
-      "region": "ua-ua",
-      "reward_url": null
-    },
-    {
-      "id": 8182,
-      "title": "Парасолька ROG",
-      "status": 1,
-      "cost": 1800,
-      "type": 3,
-      "image": "https://dlcdnwebimgs.asus.com/gain/7c355b90-572a-430d-a70f-068a56b1bc23/",
-      "region": "ua-ua",
-      "reward_url": null
-    },
-    {
-      "id": 8207,
-      "title": "Ugly",
-      "status": 1,
-      "cost": 900,
-      "type": 2,
-      "image": "https://dlcdnwebimgs.asus.com/gain/1f513189-e4ca-427e-b5d8-21869ca167a9/",
-      "region": "ua-ua",
       "reward_url": null
     },
     {
